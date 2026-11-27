@@ -1,0 +1,3 @@
+rep "Campalans RPG@rmart247@cloud"
+  path "/"
+    smartbranch "/main"
