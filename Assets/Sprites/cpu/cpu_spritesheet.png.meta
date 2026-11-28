@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: c3a042d5b6e6a86478b8b031a14e57b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9159655190000824181
+    second: cpu_spritesheet_0
+  - first:
+      213: -294105776395905181
+    second: cpu_spritesheet_1
+  - first:
+      213: -7703866317379128194
+    second: cpu_spritesheet_2
+  - first:
+      213: 1461709032835623964
+    second: cpu_spritesheet_3
+  - first:
+      213: 1417604824828184445
+    second: cpu_spritesheet_4
+  - first:
+      213: 8938636466414620457
+    second: cpu_spritesheet_5
+  - first:
+      213: -126527981330268058
+    second: cpu_spritesheet_6
+  - first:
+      213: 8179309474488737936
+    second: cpu_spritesheet_7
+  - first:
+      213: -6449930815820435623
+    second: cpu_spritesheet_8
+  - first:
+      213: 5719451898562761295
+    second: cpu_spritesheet_9
+  - first:
+      213: 4622283213009421675
+    second: cpu_spritesheet_10
+  - first:
+      213: 1642984128725751487
+    second: cpu_spritesheet_11
+  - first:
+      213: 1430377930759446679
+    second: cpu_spritesheet_12
+  - first:
+      213: -3938241481510945577
+    second: cpu_spritesheet_13
+  - first:
+      213: 7082759387872055640
+    second: cpu_spritesheet_14
+  - first:
+      213: 602433850610340511
+    second: cpu_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cpu_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1617
+        width: 366
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8010f6722e52e080800000000000000
+      internalID: -9159655190000824181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1600
+        width: 341
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3671887ca502bebf0800000000000000
+      internalID: -294105776395905181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1585
+        width: 269
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e743583b66e561590800000000000000
+      internalID: -7703866317379128194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1574
+        width: 167
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ca523fe98094410800000000000000
+      internalID: 1461709032835623964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1058
+        width: 43
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7783cfc3185ca310800000000000000
+      internalID: 1417604824828184445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1060
+        width: 167
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f0ffcd18a6c0c70800000000000000
+      internalID: 8938636466414620457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1069
+        width: 269
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66089aaa87b7e3ef0800000000000000
+      internalID: -126527981330268058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1083
+        width: 341
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09063e691aeb28170800000000000000
+      internalID: 8179309474488737936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 588
+        width: 366
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f6d21a81e3d76a0800000000000000
+      internalID: -6449930815820435623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 571
+        width: 341
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4254c3e2339f5f40800000000000000
+      internalID: 5719451898562761295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 556
+        width: 269
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b658da2a716a52040800000000000000
+      internalID: 4622283213009421675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 548
+        width: 167
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb69d443c5d0dc610800000000000000
+      internalID: 1642984128725751487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 34
+        width: 43
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790a9794629b9d310800000000000000
+      internalID: 1430377930759446679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 38
+        width: 167
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcf4defc3e8859c0800000000000000
+      internalID: -3938241481510945577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 49
+        width: 269
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8515daf13240b4260800000000000000
+      internalID: 7082759387872055640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 64
+        width: 341
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92dc4235664c5800800000000000000
+      internalID: 602433850610340511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cpu_spritesheet_0: -9159655190000824181
+      cpu_spritesheet_1: -294105776395905181
+      cpu_spritesheet_10: 4622283213009421675
+      cpu_spritesheet_11: 1642984128725751487
+      cpu_spritesheet_12: 1430377930759446679
+      cpu_spritesheet_13: -3938241481510945577
+      cpu_spritesheet_14: 7082759387872055640
+      cpu_spritesheet_15: 602433850610340511
+      cpu_spritesheet_2: -7703866317379128194
+      cpu_spritesheet_3: 1461709032835623964
+      cpu_spritesheet_4: 1417604824828184445
+      cpu_spritesheet_5: 8938636466414620457
+      cpu_spritesheet_6: -126527981330268058
+      cpu_spritesheet_7: 8179309474488737936
+      cpu_spritesheet_8: -6449930815820435623
+      cpu_spritesheet_9: 5719451898562761295
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

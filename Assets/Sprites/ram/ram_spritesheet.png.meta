@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 47d801dec2cfa1746ac2aa48dc546a3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -428015155118874128
+    second: ram_spritesheet_0
+  - first:
+      213: 7848586941749974046
+    second: ram_spritesheet_1
+  - first:
+      213: -4471867262104265820
+    second: ram_spritesheet_2
+  - first:
+      213: 2637051606417961540
+    second: ram_spritesheet_3
+  - first:
+      213: -1399431367950225332
+    second: ram_spritesheet_4
+  - first:
+      213: 445142447007974285
+    second: ram_spritesheet_5
+  - first:
+      213: -7958672785225962593
+    second: ram_spritesheet_6
+  - first:
+      213: -3214616723965498148
+    second: ram_spritesheet_7
+  - first:
+      213: 9031333683707228245
+    second: ram_spritesheet_8
+  - first:
+      213: 5874933967662521432
+    second: ram_spritesheet_9
+  - first:
+      213: -3518828156422968241
+    second: ram_spritesheet_10
+  - first:
+      213: -60534767690317345
+    second: ram_spritesheet_11
+  - first:
+      213: 5927014817232256877
+    second: ram_spritesheet_12
+  - first:
+      213: -832913795982773928
+    second: ram_spritesheet_13
+  - first:
+      213: -663178891288335108
+    second: ram_spritesheet_14
+  - first:
+      213: -1055236330892261646
+    second: ram_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ram_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1746
+        width: 445
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1e7a0fb726f0af0800000000000000
+      internalID: -428015155118874128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1725
+        width: 414
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14d6cb6d38cbec60800000000000000
+      internalID: 7848586941749974046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1706
+        width: 320
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab93970b6cb0f1c0800000000000000
+      internalID: -4471867262104265820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1694
+        width: 178
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4427aeed670b89420800000000000000
+      internalID: 2637051606417961540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1178
+        width: 16
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40b9c9d598349ce0800000000000000
+      internalID: -1399431367950225332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1182
+        width: 178
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83cb5472b67d2600800000000000000
+      internalID: 445142447007974285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1194
+        width: 320
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ba909c44d1d8190800000000000000
+      internalID: -7958672785225962593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 1213
+        width: 414
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdca10f0f136363d0800000000000000
+      internalID: -3214616723965498148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 722
+        width: 445
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550b361a22eb55d70800000000000000
+      internalID: 9031333683707228245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 701
+        width: 414
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c966d1155f78150800000000000000
+      internalID: 5874933967662521432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 682
+        width: 320
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c24ce6f6c9a2fc0800000000000000
+      internalID: -3518828156422968241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 670
+        width: 178
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1024313ffe82ff0800000000000000
+      internalID: -60534767690317345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 154
+        width: 16
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ffa97d29cf04250800000000000000
+      internalID: 5927014817232256877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 158
+        width: 178
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851bce5c055e074f0800000000000000
+      internalID: -832913795982773928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 170
+        width: 320
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfca832ef4aebc6f0800000000000000
+      internalID: -663178891288335108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ram_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 189
+        width: 414
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6841fd52c0b51f0800000000000000
+      internalID: -1055236330892261646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ram_spritesheet_0: -428015155118874128
+      ram_spritesheet_1: 7848586941749974046
+      ram_spritesheet_10: -3518828156422968241
+      ram_spritesheet_11: -60534767690317345
+      ram_spritesheet_12: 5927014817232256877
+      ram_spritesheet_13: -832913795982773928
+      ram_spritesheet_14: -663178891288335108
+      ram_spritesheet_15: -1055236330892261646
+      ram_spritesheet_2: -4471867262104265820
+      ram_spritesheet_3: 2637051606417961540
+      ram_spritesheet_4: -1399431367950225332
+      ram_spritesheet_5: 445142447007974285
+      ram_spritesheet_6: -7958672785225962593
+      ram_spritesheet_7: -3214616723965498148
+      ram_spritesheet_8: 9031333683707228245
+      ram_spritesheet_9: 5874933967662521432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 8847bbfdee85fc340be01850f36cc4dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4529419087710935502
+    second: motherboard_spritesheet_0
+  - first:
+      213: 2091087014685589070
+    second: motherboard_spritesheet_1
+  - first:
+      213: -7595645970007576972
+    second: motherboard_spritesheet_2
+  - first:
+      213: 3820125404969533180
+    second: motherboard_spritesheet_3
+  - first:
+      213: 4082071884056088329
+    second: motherboard_spritesheet_4
+  - first:
+      213: 3590992727291496634
+    second: motherboard_spritesheet_5
+  - first:
+      213: 8393624124700468902
+    second: motherboard_spritesheet_6
+  - first:
+      213: -6899410797216578355
+    second: motherboard_spritesheet_7
+  - first:
+      213: -604150974388266310
+    second: motherboard_spritesheet_8
+  - first:
+      213: -7013682121122009055
+    second: motherboard_spritesheet_9
+  - first:
+      213: 4554953981825304137
+    second: motherboard_spritesheet_10
+  - first:
+      213: -5135584313509129959
+    second: motherboard_spritesheet_11
+  - first:
+      213: -8806820240005412604
+    second: motherboard_spritesheet_12
+  - first:
+      213: 1918680729491239682
+    second: motherboard_spritesheet_13
+  - first:
+      213: 8498567836389724993
+    second: motherboard_spritesheet_14
+  - first:
+      213: 8522455370894190608
+    second: motherboard_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: motherboard_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1611
+        width: 306
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec952e199aabbde30800000000000000
+      internalID: 4529419087710935502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1596
+        width: 283
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e34c09f88050d10800000000000000
+      internalID: 2091087014685589070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1583
+        width: 218
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e2216db38d69690800000000000000
+      internalID: -7595645970007576972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1574
+        width: 125
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe77a0e0dfc30530800000000000000
+      internalID: 3820125404969533180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1058
+        width: 28
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90fc5c430ce66a830800000000000000
+      internalID: 4082071884056088329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1060
+        width: 139
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8883d0cd4c5d130800000000000000
+      internalID: 3590992727291496634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1068
+        width: 231
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6abea8ba42c7470800000000000000
+      internalID: 8393624124700468902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1080
+        width: 290
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc449604f6e5040a0800000000000000
+      internalID: -6899410797216578355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 582
+        width: 306
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba91e4c3ef9d97f0800000000000000
+      internalID: -604150974388266310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 567
+        width: 283
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120b30b55456aae90800000000000000
+      internalID: -7013682121122009055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 555
+        width: 218
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946c2f66382763f30800000000000000
+      internalID: 4554953981825304137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 548
+        width: 125
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911583fb64dbab8b0800000000000000
+      internalID: -5135584313509129959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 34
+        width: 28
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409c1c9f6a3e7c580800000000000000
+      internalID: -8806820240005412604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 38
+        width: 139
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20376b635f580aa10800000000000000
+      internalID: 1918680729491239682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 47
+        width: 231
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143d19b7b6af0f570800000000000000
+      internalID: 8498567836389724993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: motherboard_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 60
+        width: 290
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018a4448108d54670800000000000000
+      internalID: 8522455370894190608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      motherboard_spritesheet_0: 4529419087710935502
+      motherboard_spritesheet_1: 2091087014685589070
+      motherboard_spritesheet_10: 4554953981825304137
+      motherboard_spritesheet_11: -5135584313509129959
+      motherboard_spritesheet_12: -8806820240005412604
+      motherboard_spritesheet_13: 1918680729491239682
+      motherboard_spritesheet_14: 8498567836389724993
+      motherboard_spritesheet_15: 8522455370894190608
+      motherboard_spritesheet_2: -7595645970007576972
+      motherboard_spritesheet_3: 3820125404969533180
+      motherboard_spritesheet_4: 4082071884056088329
+      motherboard_spritesheet_5: 3590992727291496634
+      motherboard_spritesheet_6: 8393624124700468902
+      motherboard_spritesheet_7: -6899410797216578355
+      motherboard_spritesheet_8: -604150974388266310
+      motherboard_spritesheet_9: -7013682121122009055
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: a6ab75da830735649ad2114a6e6af39e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5066516300290199412
+    second: cpu_air_cooler_spritesheet_0
+  - first:
+      213: -4816224673942532025
+    second: cpu_air_cooler_spritesheet_1
+  - first:
+      213: -8335289930607276565
+    second: cpu_air_cooler_spritesheet_2
+  - first:
+      213: 7587828310974103032
+    second: cpu_air_cooler_spritesheet_3
+  - first:
+      213: 2289775539634473932
+    second: cpu_air_cooler_spritesheet_4
+  - first:
+      213: -9091836241201107618
+    second: cpu_air_cooler_spritesheet_5
+  - first:
+      213: -6060626292076344873
+    second: cpu_air_cooler_spritesheet_6
+  - first:
+      213: -2810615060135091104
+    second: cpu_air_cooler_spritesheet_7
+  - first:
+      213: -9036389253802747712
+    second: cpu_air_cooler_spritesheet_8
+  - first:
+      213: 4655227642998392814
+    second: cpu_air_cooler_spritesheet_9
+  - first:
+      213: 6511455027137998962
+    second: cpu_air_cooler_spritesheet_10
+  - first:
+      213: -8799516248539526866
+    second: cpu_air_cooler_spritesheet_11
+  - first:
+      213: 1584746786135457177
+    second: cpu_air_cooler_spritesheet_12
+  - first:
+      213: -2514486334536185079
+    second: cpu_air_cooler_spritesheet_13
+  - first:
+      213: 4682964904892558702
+    second: cpu_air_cooler_spritesheet_14
+  - first:
+      213: -4821143333100537073
+    second: cpu_air_cooler_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1590
+        width: 342
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f06874bb1ef4640800000000000000
+      internalID: 5066516300290199412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1585
+        width: 398
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7401f2f2d25592db0800000000000000
+      internalID: -4816224673942532025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1585
+        width: 400
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed434a68f9135c80800000000000000
+      internalID: -8335289930607276565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 1590
+        width: 345
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd734495a16d4960800000000000000
+      internalID: 7587828310974103032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1087
+        width: 244
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb8a47b8bae6cf10800000000000000
+      internalID: 2289775539634473932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1085
+        width: 345
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d6f27fb1f43d180800000000000000
+      internalID: -9091836241201107618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1086
+        width: 401
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d985687f7454eba0800000000000000
+      internalID: -6060626292076344873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1090
+        width: 398
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064e84c7e70bef8d0800000000000000
+      internalID: -2810615060135091104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 584
+        width: 342
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c81eeab9db489280800000000000000
+      internalID: -9036389253802747712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 578
+        width: 398
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee78f7970e0ba9040800000000000000
+      internalID: 4655227642998392814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 574
+        width: 400
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270fd7719d55d5a50800000000000000
+      internalID: 6511455027137998962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 573
+        width: 345
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2906820896d1e580800000000000000
+      internalID: -8799516248539526866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 63
+        width: 244
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dbb8e3ec62ef510800000000000000
+      internalID: 1584746786135457177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 54
+        width: 345
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b85654000ca1dd0800000000000000
+      internalID: -2514486334536185079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 49
+        width: 400
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dedb305cb3df040800000000000000
+      internalID: 4682964904892558702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cpu_air_cooler_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 49
+        width: 399
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bbc4b9eabd71db0800000000000000
+      internalID: -4821143333100537073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cpu_air_cooler_spritesheet_0: 5066516300290199412
+      cpu_air_cooler_spritesheet_1: -4816224673942532025
+      cpu_air_cooler_spritesheet_10: 6511455027137998962
+      cpu_air_cooler_spritesheet_11: -8799516248539526866
+      cpu_air_cooler_spritesheet_12: 1584746786135457177
+      cpu_air_cooler_spritesheet_13: -2514486334536185079
+      cpu_air_cooler_spritesheet_14: 4682964904892558702
+      cpu_air_cooler_spritesheet_15: -4821143333100537073
+      cpu_air_cooler_spritesheet_2: -8335289930607276565
+      cpu_air_cooler_spritesheet_3: 7587828310974103032
+      cpu_air_cooler_spritesheet_4: 2289775539634473932
+      cpu_air_cooler_spritesheet_5: -9091836241201107618
+      cpu_air_cooler_spritesheet_6: -6060626292076344873
+      cpu_air_cooler_spritesheet_7: -2810615060135091104
+      cpu_air_cooler_spritesheet_8: -9036389253802747712
+      cpu_air_cooler_spritesheet_9: 4655227642998392814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

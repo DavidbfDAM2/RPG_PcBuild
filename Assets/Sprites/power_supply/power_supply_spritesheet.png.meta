@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 12cceae1afcd86f4c8b4f0dc1a78b5e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5411091681343403565
+    second: power_supply_spritesheet_0
+  - first:
+      213: -8160795546435766330
+    second: power_supply_spritesheet_1
+  - first:
+      213: 2869523085113517418
+    second: power_supply_spritesheet_2
+  - first:
+      213: -845240471175116179
+    second: power_supply_spritesheet_3
+  - first:
+      213: -729740449648498673
+    second: power_supply_spritesheet_4
+  - first:
+      213: 7215853095767120086
+    second: power_supply_spritesheet_5
+  - first:
+      213: 7179740373364973848
+    second: power_supply_spritesheet_6
+  - first:
+      213: -6803538594293433614
+    second: power_supply_spritesheet_7
+  - first:
+      213: -2802138516144196548
+    second: power_supply_spritesheet_8
+  - first:
+      213: 193747751430367293
+    second: power_supply_spritesheet_9
+  - first:
+      213: 4582690989699111773
+    second: power_supply_spritesheet_10
+  - first:
+      213: 4772261786133836497
+    second: power_supply_spritesheet_11
+  - first:
+      213: -4661404990911037344
+    second: power_supply_spritesheet_12
+  - first:
+      213: -171959025692376288
+    second: power_supply_spritesheet_13
+  - first:
+      213: 7655389834185702422
+    second: power_supply_spritesheet_14
+  - first:
+      213: -4771836514775788532
+    second: power_supply_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: power_supply_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1654
+        width: 309
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d98476f8c0f7e4b0800000000000000
+      internalID: -5411091681343403565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1644
+        width: 401
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c73b1230b70fbe80800000000000000
+      internalID: -8160795546435766330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1640
+        width: 438
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6569f2ea0892d720800000000000000
+      internalID: 2869523085113517418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 1645
+        width: 413
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ac2dd054a1544f0800000000000000
+      internalID: -845240471175116179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1145
+        width: 334
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08a7786de07fd5f0800000000000000
+      internalID: -729740449648498673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1132
+        width: 413
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d81a9cc82cd32460800000000000000
+      internalID: 7215853095767120086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1127
+        width: 438
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81123f564df83a360800000000000000
+      internalID: 7179740373364973848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 1130
+        width: 401
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faba77f1b9f491a0800000000000000
+      internalID: -6803538594293433614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 629
+        width: 309
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34f8cdadddcc19d0800000000000000
+      internalID: -2802138516144196548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 617
+        width: 401
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38a90cad8450b200800000000000000
+      internalID: 193747751430367293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 614
+        width: 438
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b166ccc2df89f30800000000000000
+      internalID: 4582690989699111773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 619
+        width: 413
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2bda95fca7a3240800000000000000
+      internalID: 4772261786133836497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 120
+        width: 334
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060c382abdc5f4fb0800000000000000
+      internalID: -4661404990911037344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 108
+        width: 413
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0230fad5d241d9df0800000000000000
+      internalID: -171959025692376288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 103
+        width: 438
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c76c38e786d3a60800000000000000
+      internalID: 7655389834185702422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: power_supply_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 107
+        width: 401
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c041d8ad8f707cdb0800000000000000
+      internalID: -4771836514775788532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      power_supply_spritesheet_0: -5411091681343403565
+      power_supply_spritesheet_1: -8160795546435766330
+      power_supply_spritesheet_10: 4582690989699111773
+      power_supply_spritesheet_11: 4772261786133836497
+      power_supply_spritesheet_12: -4661404990911037344
+      power_supply_spritesheet_13: -171959025692376288
+      power_supply_spritesheet_14: 7655389834185702422
+      power_supply_spritesheet_15: -4771836514775788532
+      power_supply_spritesheet_2: 2869523085113517418
+      power_supply_spritesheet_3: -845240471175116179
+      power_supply_spritesheet_4: -729740449648498673
+      power_supply_spritesheet_5: 7215853095767120086
+      power_supply_spritesheet_6: 7179740373364973848
+      power_supply_spritesheet_7: -6803538594293433614
+      power_supply_spritesheet_8: -2802138516144196548
+      power_supply_spritesheet_9: 193747751430367293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
