@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 76154786015542049}
   - component: {fileID: 8783970684058195838}
   - component: {fileID: 4734087778934103844}
+  - component: {fileID: 4784548131534946772}
   m_Layer: 0
   m_Name: Zone-Sign
   m_TagString: Untagged
@@ -186,6 +187,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &4784548131534946772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2650492193631181979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a7b0a3e26dce3a4185be0f9f788408a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  signText: {fileID: 6934581053010391012}
 --- !u!1 &6934581053010391012
 GameObject:
   m_ObjectHideFlags: 0
@@ -203,7 +217,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &6732065216190523027
 RectTransform:
   m_ObjectHideFlags: 0
