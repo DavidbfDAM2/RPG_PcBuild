@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ZoneSign : MonoBehaviour
+public class ZoneSign : MonoBehaviour   // mostra el nom de la zona quan el player s'hi acosta (box collider 2d amb trigger)
 {
 
     [SerializeField]
