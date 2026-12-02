@@ -30,13 +30,14 @@ public class CameraController : MonoBehaviour {
     // Use this for initialization
     void Start () {
         //posa el target allà on tenim el jugador, busquem el controlador (l'script)
+        target = GameObject.FindGameObjectWithTag("Player");
 
         Debug.Log("CameraController:: Background (min/max) (" + backgroundMap.localBounds.min + "/" + backgroundMap.localBounds.max + ")");
 
         //posicionem inicialment la camera al mig del mapa
         transform.position = new Vector3(
-            (backgroundMap.localBounds.max.x + backgroundMap.localBounds.min.x) / 2,
-            (backgroundMap.localBounds.max.y + backgroundMap.localBounds.min.y) / 2,
+            target.transform.position.x, 
+            target.transform.position.y,
             transform.position.z
         );
         Debug.Log("CameraController:: InitialPos: " + transform.position);
