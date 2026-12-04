@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Mostra la certificacio final i la pantalla blava.
+// Mostra la certificació final i la pantalla blava.
 public class PSUResultUI : MonoBehaviour
 {
     public GameObject resultPanel;
@@ -29,13 +29,13 @@ public class PSUResultUI : MonoBehaviour
     {
         if (continueButton != null)
         {
-            continueButton.onClick.AddListener(OnContinue);
+            continueButton.onClick.AddListener(EnContinuar);
         }
 
-        Hide();
+        Amagar();
     }
 
-    public void ShowResult(PSUGrade grade, float time, int errorCount, int psuWatts, int loadWatts)
+    public void MostrarResultat(PSUGrade nota, float temps, int nombreErrors)
     {
         if (resultPanel != null)
         {
@@ -46,16 +46,16 @@ public class PSUResultUI : MonoBehaviour
             bsodPanel.SetActive(false);
         }
 
-        Color tierColor = grade == PSUGrade.Gold ? goldColor :
-            grade == PSUGrade.Silver ? silverColor : bronzeColor;
+        Color colorNota = nota == PSUGrade.Or ? goldColor :
+            nota == PSUGrade.Plata ? silverColor : bronzeColor;
 
         if (badgeBackground != null)
         {
-            badgeBackground.color = tierColor;
+            badgeBackground.color = colorNota;
         }
         if (badgeLabel != null)
         {
-            badgeLabel.text = grade.ToString().ToUpper();
+            badgeLabel.text = NomNota(nota).ToUpper();
             badgeLabel.color = darkTextColor;
         }
         if (badgeSubLabel != null)
@@ -65,34 +65,33 @@ public class PSUResultUI : MonoBehaviour
         }
         if (titleLabel != null)
         {
-            titleLabel.text = "CERTIFICACIO OBTINGUDA";
+            titleLabel.text = "CERTIFICACIÓ OBTINGUDA";
         }
         if (statsLabel != null)
         {
             statsLabel.text =
-                "Temps: " + FormatTime(time) + "\n" +
-                "Errors: " + errorCount + "\n" +
-                "PSU: " + psuWatts + " W\n" +
-                "Carrega: " + loadWatts + " W";
+                "Temps: " + FormatarTemps(temps) + "\n" +
+                "Errors: " + nombreErrors + "\n" +
+                "Certificat: " + NomNota(nota);
         }
         if (messageLabel != null)
         {
-            if (grade == PSUGrade.Gold)
+            if (nota == PSUGrade.Or)
             {
-                messageLabel.text = "Muntatge perfecte. La PSU treballa amb eficiencia maxima.";
+                messageLabel.text = "Muntatge perfecte. La PSU treballa amb eficiència màxima.";
             }
-            else if (grade == PSUGrade.Silver)
+            else if (nota == PSUGrade.Plata)
             {
                 messageLabel.text = "Bon muntatge. La PSU funciona correctament.";
             }
             else
             {
-                messageLabel.text = "PSU funcional. Has acabat el muntatge, pero hi ha marge de millora.";
+                messageLabel.text = "PSU funcional. Has acabat el muntatge, però hi ha marge de millora.";
             }
         }
     }
 
-    public void ShowBsod(int errorCount)
+    public void MostrarPantallaBlava(int nombreErrors)
     {
         if (bsodPanel != null)
         {
@@ -105,12 +104,12 @@ public class PSUResultUI : MonoBehaviour
         if (bsodLabel != null)
         {
             bsodLabel.text = ":(\n" +
-                "Massa errors al sistema (" + errorCount + ").\n" +
-                "Reiniciant la fase...";
+                "Massa errors al sistema (" + nombreErrors + ").\n" +
+                "Reiniciant els cables...";
         }
     }
 
-    public void Hide()
+    public void Amagar()
     {
         if (resultPanel != null)
         {
@@ -122,22 +121,37 @@ public class PSUResultUI : MonoBehaviour
         }
     }
 
-    public void OnContinue()
+    public void EnContinuar()
     {
-        string lastArea = GameManager.instance != null ? GameManager.instance.GetLastArea() : null;
+        string ultimaArea = GameManager.instance != null ? GameManager.instance.GetLastArea() : null;
 
-        if (string.IsNullOrEmpty(lastArea) || lastArea == "PowerSuply")
+        if (string.IsNullOrEmpty(ultimaArea) || ultimaArea == "PowerSuply")
         {
-            lastArea = "Test1";
+            ultimaArea = "Test1";
         }
 
-        SceneManager.LoadScene(lastArea);
+        SceneManager.LoadScene(ultimaArea);
     }
 
-    private string FormatTime(float time)
+    private static string NomNota(PSUGrade nota)
     {
-        int minutes = Mathf.FloorToInt(time / 60f);
-        int seconds = Mathf.FloorToInt(time % 60f);
-        return minutes.ToString("00") + ":" + seconds.ToString("00");
+        switch (nota)
+        {
+            case PSUGrade.Or:
+                return "Or";
+            case PSUGrade.Plata:
+                return "Plata";
+            case PSUGrade.Bronze:
+                return "Bronze";
+            default:
+                return "Pendent";
+        }
+    }
+
+    private string FormatarTemps(float temps)
+    {
+        int minuts = Mathf.FloorToInt(temps / 60f);
+        int segons = Mathf.FloorToInt(temps % 60f);
+        return minuts.ToString("00") + ":" + segons.ToString("00");
     }
 }

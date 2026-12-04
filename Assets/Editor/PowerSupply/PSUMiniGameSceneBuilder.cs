@@ -106,12 +106,6 @@ public static class PSUMiniGameSceneBuilder
         manager.cables = cables;
         manager.sockets = sockets;
 
-        PSUWattPanel wattPanel = BuildWattsPanel(canvas.transform, manager);
-        manager.wattsPanel = wattPanel.gameObject;
-        manager.wattPanel = wattPanel;
-
-        VoltagePhase voltagePhase = BuildVoltagePanel(canvas.transform, manager);
-
         manager.cableDragLayer = CreateStretch("CableDragLayer", canvas.transform, Color.clear, false);
         manager.sparkLayer = CreateStretch("SparkLayer", canvas.transform, Color.clear, false);
 
@@ -125,8 +119,6 @@ public static class PSUMiniGameSceneBuilder
         manager.errorFlash = errorFlash;
 
         BuildResultUI(canvas.transform, manager);
-
-        manager.voltagePhase = voltagePhase;
 
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, ScenePath);
@@ -171,7 +163,7 @@ public static class PSUMiniGameSceneBuilder
 
         CreateRect("HeaderAccent", header, new Vector2(0f, -48f), new Vector2(1800f, 4f), AccentColor, false);
 
-        CreateText("Title", header, "CENTRAL ELECTRICA  /  PSU", 32f, AccentColor,
+        CreateText("Title", header, "CENTRAL ELÈCTRICA  /  PSU", 32f, AccentColor,
             TextAlignmentOptions.Left, new Vector2(-620f, 12f), new Vector2(600f, 60f), FontStyles.Bold);
 
         manager.phaseLabel = CreateText("PhaseLabel", header, "FASE 1 / CABLES", 20f, TextColor,
@@ -204,7 +196,7 @@ public static class PSUMiniGameSceneBuilder
 
         CreateImage("PsuImage", psuBay, LoadSprite("Assets/Sprites/02_PowerSupply/power_supply_00.png"),
             new Vector2(0f, 45f), new Vector2(350f, 350f), Color.white);
-        CreateText("PsuLabel", psuBay, "FONT D'ALIMENTACIO", 22f, AccentColor,
+        CreateText("PsuLabel", psuBay, "FONT D'ALIMENTACIÓ", 22f, AccentColor,
             TextAlignmentOptions.Center, new Vector2(0f, -190f), new Vector2(400f, 50f), FontStyles.Bold);
 
         RectTransform board = CreateRect("ComponentBoard", panel, new Vector2(300f, 20f), new Vector2(1000f, 560f),
@@ -297,146 +289,6 @@ public static class PSUMiniGameSceneBuilder
         cables[index] = cable;
     }
 
-    private static PSUWattPanel BuildWattsPanel(Transform parent, PSUMiniGameManager manager)
-    {
-        RectTransform panel = CreateRect("WattsPanel", parent, new Vector2(0f, -20f), new Vector2(1800f, 820f),
-            Color.clear, false);
-
-        PSUWattPanel wattPanel = panel.gameObject.AddComponent<PSUWattPanel>();
-        wattPanel.manager = manager;
-
-        CreateText("WattsTitle", panel, "CONSUM DELS COMPONENTS", 26f, AccentColor,
-            TextAlignmentOptions.Left, new Vector2(-380f, 340f), new Vector2(700f, 50f), FontStyles.Bold);
-
-        string[] names = { "CPU", "GPU", "Placa base", "RAM", "SSD", "Ventiladors" };
-        int[] values = { 125, 250, 60, 15, 10, 15 };
-        PSUComponentRow[] rows = new PSUComponentRow[names.Length];
-
-        for (int i = 0; i < names.Length; i++)
-        {
-            float y = 240f - i * 72f;
-            Button rowButton = CreateButtonBackground("Row_" + names[i], panel, new Vector2(-380f, y),
-                new Vector2(720f, 58f), PanelColor);
-
-            TMP_Text nameText = CreateText("Name", rowButton.transform, names[i], 20f, TextColor,
-                TextAlignmentOptions.Left, new Vector2(-160f, 0f), new Vector2(300f, 40f), FontStyles.Normal);
-
-            TMP_Text wattsText = CreateText("Watts", rowButton.transform, "? W", 20f, MutedColor,
-                TextAlignmentOptions.Right, new Vector2(240f, 0f), new Vector2(120f, 40f), FontStyles.Bold);
-
-            Image check = CreateCircle("Check", rowButton.transform, new Vector2(320f, 0f),
-                new Vector2(24f, 24f), GreenColor);
-            check.enabled = false;
-
-            rows[i] = new PSUComponentRow
-            {
-                componentName = names[i],
-                watts = values[i],
-                button = rowButton,
-                nameLabel = nameText,
-                wattsLabel = wattsText,
-                check = check
-            };
-        }
-
-        wattPanel.components = rows;
-
-        CreateText("TotalCaption", panel, "TOTAL", 22f, MutedColor, TextAlignmentOptions.Center,
-            new Vector2(450f, 340f), new Vector2(380f, 40f), FontStyles.Bold);
-
-        wattPanel.totalLabel = CreateText("TotalValue", panel, "? W", 54f, AccentColor,
-            TextAlignmentOptions.Center, new Vector2(450f, 260f), new Vector2(380f, 80f), FontStyles.Bold);
-
-        wattPanel.psu450Button = CreateButton("Psu450", panel, "450 W\ns'apaga", new Vector2(450f, 130f),
-            new Vector2(380f, 96f), new Color(0.55f, 0.16f, 0.16f, 1f), 24f);
-        wattPanel.psu650Button = CreateButton("Psu650", panel, "650 W\noptim", new Vector2(450f, 10f),
-            new Vector2(380f, 96f), new Color(0.12f, 0.42f, 0.24f, 1f), 24f);
-        wattPanel.psu850Button = CreateButton("Psu850", panel, "850 W\n+20 s", new Vector2(450f, -110f),
-            new Vector2(380f, 96f), new Color(0.5f, 0.4f, 0.12f, 1f), 24f);
-
-        wattPanel.feedbackLabel = CreateText("Feedback", panel, "Revela tots els components.",
-            20f, MutedColor, TextAlignmentOptions.Center, new Vector2(450f, -250f), new Vector2(520f, 80f),
-            FontStyles.Normal);
-
-        panel.gameObject.SetActive(false);
-        return wattPanel;
-    }
-
-    private static VoltagePhase BuildVoltagePanel(Transform parent, PSUMiniGameManager manager)
-    {
-        RectTransform panel = CreateRect("VoltagePanel", parent, new Vector2(0f, -20f), new Vector2(1800f, 820f),
-            Color.clear, false);
-
-        CreateText("VoltageTitle", panel, "RECTIFICADOR  AC  ->  DC", 26f, AccentColor,
-            TextAlignmentOptions.Center, new Vector2(0f, 355f), new Vector2(900f, 50f), FontStyles.Bold);
-
-        RectTransform scope = CreateRect("Scope", panel, new Vector2(0f, 40f), new Vector2(1300f, 460f),
-            new Color(0.02f, 0.035f, 0.055f, 1f), false);
-
-        for (int i = 0; i < 6; i++)
-        {
-            CreateRect("ScopeH" + i, scope, new Vector2(0f, -180f + i * 72f), new Vector2(1240f, 2f),
-                new Color(1f, 1f, 1f, 0.05f), false);
-            CreateRect("ScopeV" + i, scope, new Vector2(-540f + i * 216f, 0f), new Vector2(2f, 420f),
-                new Color(1f, 1f, 1f, 0.05f), false);
-        }
-
-        Image greenBand = CreateRect("GreenBand", scope, Vector2.zero, new Vector2(1200f, 90f),
-            new Color(0.2f, 1f, 0.4f, 0.12f), false).GetComponent<Image>();
-
-        RectTransform waveLayer = CreateRect("WaveLayer", scope, Vector2.zero, new Vector2(1200f, 420f),
-            Color.clear, false);
-
-        RectTransform clickCatcher = CreateRect("ClickCatcher", scope, Vector2.zero, new Vector2(1200f, 420f),
-            new Color(0f, 0f, 0f, 0.001f), true);
-
-        VoltagePhase voltage = clickCatcher.gameObject.AddComponent<VoltagePhase>();
-        voltage.manager = manager;
-        voltage.waveLayer = waveLayer;
-        voltage.greenBand = greenBand;
-
-        voltage.voltageLabel = CreateText("VoltageValue", scope, "0 V AC", 22f, TextColor,
-            TextAlignmentOptions.Left, new Vector2(-530f, 190f), new Vector2(200f, 40f), FontStyles.Bold);
-
-        voltage.loadLabel = CreateText("LoadLabel", scope, "Carrega 0%", 18f, MutedColor,
-            TextAlignmentOptions.Left, new Vector2(-530f, -190f), new Vector2(200f, 40f), FontStyles.Normal);
-
-        RectTransform loadBarBg = CreateRect("LoadBarBg", scope, new Vector2(260f, -190f),
-            new Vector2(340f, 24f), new Color(1f, 1f, 1f, 0.1f), false);
-
-        RectTransform loadBarFill = CreateRect("LoadBarFill", loadBarBg, Vector2.zero,
-            new Vector2(340f, 24f), GreenColor, false);
-
-        Image loadFill = loadBarFill.GetComponent<Image>();
-        loadFill.type = Image.Type.Filled;
-        loadFill.fillMethod = Image.FillMethod.Horizontal;
-        loadFill.fillOrigin = 0;
-        loadFill.fillAmount = 0f;
-        voltage.loadFill = loadFill;
-
-        Image[] progressCells = new Image[6];
-
-        for (int i = 0; i < progressCells.Length; i++)
-        {
-            progressCells[i] = CreateRect("Progress" + i, panel,
-                new Vector2(-350f + i * 140f, -245f), new Vector2(120f, 26f),
-                new Color(1f, 1f, 1f, 0.12f), false).GetComponent<Image>();
-        }
-
-        voltage.progressCells = progressCells;
-
-        voltage.progressLabel = CreateText("ProgressLabel", panel, "APLANAT 0/6", 20f, TextColor,
-            TextAlignmentOptions.Center, new Vector2(0f, -290f), new Vector2(500f, 40f), FontStyles.Bold);
-
-        voltage.infoLabel = CreateText("VoltageInfo", panel,
-            "Clica quan el punt blanc sigui dins la banda verda.", 20f, MutedColor,
-            TextAlignmentOptions.Center, new Vector2(0f, -345f), new Vector2(1100f, 40f), FontStyles.Normal);
-
-        manager.voltagePanel = panel.gameObject;
-        panel.gameObject.SetActive(false);
-        return voltage;
-    }
-
     private static void BuildResultUI(Transform parent, PSUMiniGameManager manager)
     {
         GameObject resultRoot = new GameObject("ResultUI", typeof(RectTransform));
@@ -454,18 +306,18 @@ public static class PSUMiniGameSceneBuilder
         RectTransform card = CreateRect("Card", resultPanel, Vector2.zero, new Vector2(900f, 620f),
             new Color(0.035f, 0.055f, 0.09f, 1f), false);
 
-        TMP_Text title = CreateText("ResultTitle", card, "CERTIFICACIO OBTINGUDA", 28f, AccentColor,
+        TMP_Text title = CreateText("ResultTitle", card, "CERTIFICACIÓ OBTINGUDA", 28f, AccentColor,
             TextAlignmentOptions.Center, new Vector2(0f, 250f), new Vector2(800f, 50f), FontStyles.Bold);
 
         Image badge = CreateCircle("Badge", card, new Vector2(0f, 90f), new Vector2(230f, 230f), AccentColor);
 
-        TMP_Text badgeLabel = CreateText("BadgeLabel", card, "GOLD", 42f, new Color(0.05f, 0.06f, 0.08f, 1f),
+        TMP_Text badgeLabel = CreateText("BadgeLabel", card, "OR", 42f, new Color(0.05f, 0.06f, 0.08f, 1f),
             TextAlignmentOptions.Center, new Vector2(0f, 100f), new Vector2(300f, 60f), FontStyles.Bold);
 
         TMP_Text badgeSub = CreateText("BadgeSub", card, "80 PLUS", 18f, new Color(0.05f, 0.06f, 0.08f, 1f),
             TextAlignmentOptions.Center, new Vector2(0f, 48f), new Vector2(300f, 40f), FontStyles.Bold);
 
-        TMP_Text stats = CreateText("Stats", card, "Temps: 00:00\nErrors: 0\nPSU: 650 W\nCarrega: 475 W",
+        TMP_Text stats = CreateText("Stats", card, "Temps: 00:00\nErrors: 0\nCertificat: Pendent",
             22f, TextColor, TextAlignmentOptions.Left, new Vector2(-300f, -140f), new Vector2(300f, 180f),
             FontStyles.Normal);
 
@@ -485,7 +337,7 @@ public static class PSUMiniGameSceneBuilder
             TextAlignmentOptions.Center, new Vector2(0f, 20f), new Vector2(900f, 60f), FontStyles.Bold);
 
         TMP_Text bsodLabel = CreateText("BsodLabel", bsodPanel,
-            "Massa errors al sistema.\nReiniciant la fase...", 24f, Color.white,
+            "Massa errors al sistema.\nReiniciant els cables...", 24f, Color.white,
             TextAlignmentOptions.Center, new Vector2(0f, -100f), new Vector2(900f, 160f), FontStyles.Normal);
 
         PSUResultUI resultUI = resultRoot.AddComponent<PSUResultUI>();

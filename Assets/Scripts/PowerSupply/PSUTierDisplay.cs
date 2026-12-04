@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-// Component per l'escena final de muntatge: mostra la PSU i la certificacio obtingudes.
+// Mostra el certificat de la PSU a l'escena final de muntatge.
 public class PSUTierDisplay : MonoBehaviour
 {
     public TMP_Text label;
@@ -14,10 +14,10 @@ public class PSUTierDisplay : MonoBehaviour
 
     private void Start()
     {
-        Refresh();
+        Actualitzar();
     }
 
-    public void Refresh()
+    public void Actualitzar()
     {
         if (label == null)
         {
@@ -31,19 +31,35 @@ public class PSUTierDisplay : MonoBehaviour
             return;
         }
 
-        label.text = "PSU: " + GameManager.instance.psuWatts + " W | " + GameManager.instance.psuTier;
+        PSUGrade nota = GameManager.instance.psuTier;
+        label.text = "PSU: " + NomNota(nota);
 
-        if (GameManager.instance.psuTier == PSUGrade.Gold)
+        if (nota == PSUGrade.Or)
         {
             label.color = goldColor;
         }
-        else if (GameManager.instance.psuTier == PSUGrade.Silver)
+        else if (nota == PSUGrade.Plata)
         {
             label.color = silverColor;
         }
         else
         {
             label.color = bronzeColor;
+        }
+    }
+
+    private static string NomNota(PSUGrade nota)
+    {
+        switch (nota)
+        {
+            case PSUGrade.Or:
+                return "Or";
+            case PSUGrade.Plata:
+                return "Plata";
+            case PSUGrade.Bronze:
+                return "Bronze";
+            default:
+                return "pendent";
         }
     }
 }

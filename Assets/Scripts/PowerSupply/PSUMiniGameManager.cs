@@ -5,38 +5,31 @@ using UnityEngine.UI;
 
 public enum PSUGrade
 {
-    None,
+    Cap,
     Bronze,
-    Silver,
-    Gold
+    Plata,
+    Or
 }
 
-// Coordina les tres fases del minijoc de la font d'alimentacio:
-// cables -> potencia -> senyal AC/DC -> resultat.
+// Minijoc de la PSU reduït a una sola fase: connectar els quatre cables.
 public class PSUMiniGameManager : MonoBehaviour
 {
     public enum Phase
     {
         Cables,
-        Watts,
-        Voltage,
-        Result
+        Resultat
     }
 
     public static PSUMiniGameManager Instance { get; private set; }
 
-    [Header("Panells de fase")]
+    [Header("Panells")]
     public GameObject cablesPanel;
-    public GameObject wattsPanel;
-    public GameObject voltagePanel;
 
-    [Header("Referencies del minijoc")]
+    [Header("Referències del minijoc")]
     public CableDrag[] cables;
     public CableSocket[] sockets;
     public RectTransform cableDragLayer;
     public Canvas uiCanvas;
-    public PSUWattPanel wattPanel;
-    public VoltagePhase voltagePhase;
     public PSUResultUI resultUI;
 
     [Header("HUD")]
@@ -51,15 +44,12 @@ public class PSUMiniGameManager : MonoBehaviour
 
     [Header("Regles")]
     public int maxErrors = 5;
-    public int maxVoltageFailures = 3;
     public float goldTime = 120f;
     public float silverTime = 180f;
     public int goldMaxErrors = 1;
     public int silverMaxErrors = 3;
-    public float psu850PenaltySeconds = 20f;
-    public float psu450PenaltySeconds = 15f;
 
-    [Header("Feedback")]
+    [Header("Retorn visual")]
     public Color errorColor = new Color(1f, 0.25f, 0.2f, 1f);
     public Color okColor = new Color(0.2f, 1f, 0.45f, 1f);
     public Color lampOnColor = new Color(1f, 0.25f, 0.2f, 1f);
@@ -67,23 +57,20 @@ public class PSUMiniGameManager : MonoBehaviour
     public float flashDuration = 0.28f;
     public float transitionDelay = 0.7f;
 
-    private Phase phase = Phase.Cables;
-    private bool running;
-    private bool started;
-    private float elapsed;
-    private float penaltySeconds;
+    private Phase fase = Phase.Cables;
+    private bool enMarxa;
+    private bool iniciat;
+    private float tempsTranscorregut;
     private int errors;
-    private int voltageFailures;
-    private int connectedCables;
-    private int selectedPsuWatts;
+    private int cablesConnectats;
 
-    public Phase CurrentPhase => phase;
-    public bool IsRunning => running;
-    public float Elapsed => elapsed;
-    public float TotalTime => elapsed + penaltySeconds;
+    public Phase FaseActual => fase;
+    public bool EnMarxa => enMarxa;
+    public float TempsTotal => tempsTranscorregut;
     public int Errors => errors;
-    public int VoltageFailures => voltageFailures;
-    public int SelectedPsuWatts => selectedPsuWatts;
+    public int CablesConnectats => cablesConnectats;
+
+    private int TotalCables => cables != null ? cables.Length : 4;
 
     private void Awake()
     {
@@ -92,22 +79,22 @@ public class PSUMiniGameManager : MonoBehaviour
 
     private void Start()
     {
-        BeginMinigame();
+        IniciarMinijoc();
     }
 
     private void Update()
     {
-        if (!running)
+        if (!enMarxa)
         {
             return;
         }
 
-        if (started)
+        if (iniciat)
         {
-            elapsed += Time.deltaTime;
+            tempsTranscorregut += Time.deltaTime;
         }
 
-        UpdateHud();
+        ActualitzarHud();
     }
 
     private void OnDestroy()
@@ -118,98 +105,59 @@ public class PSUMiniGameManager : MonoBehaviour
         }
     }
 
-    public void BeginMinigame()
+    public void IniciarMinijoc()
     {
         StopAllCoroutines();
 
-        phase = Phase.Cables;
+        fase = Phase.Cables;
         errors = 0;
-        voltageFailures = 0;
-        connectedCables = 0;
-        selectedPsuWatts = 0;
-        elapsed = 0f;
-        penaltySeconds = 0f;
-        started = false;
-        running = true;
+        cablesConnectats = 0;
+        tempsTranscorregut = 0f;
+        iniciat = false;
+        enMarxa = true;
 
-        ResetCables();
-        if (wattPanel != null)
-        {
-            wattPanel.ResetPanel();
-        }
-        if (voltagePhase != null)
-        {
-            voltagePhase.ResetPhase();
-        }
+        ReiniciarCables();
+
         if (resultUI != null)
         {
-            resultUI.Hide();
+            resultUI.Amagar();
         }
 
-        SetPhase(Phase.Cables);
-        SetStatus("Connecta els quatre cables de la PSU.");
-        UpdateHud();
+        CanviarFase(Phase.Cables);
+        EstablirMissatge("Connecta els quatre cables de la PSU.");
+        ActualitzarHud();
     }
 
-    public void StartTimer()
+    // El temps comença a comptar quan el jugador agafa el primer cable.
+    public void IniciarTemporitzador()
     {
-        started = true;
+        iniciat = true;
     }
 
-    public void RestartMinigame()
+    private void CanviarFase(Phase nova)
     {
-        BeginMinigame();
-    }
-
-    private void SetPhase(Phase next)
-    {
-        phase = next;
+        fase = nova;
 
         if (cablesPanel != null)
         {
-            cablesPanel.SetActive(next == Phase.Cables);
-        }
-        if (wattsPanel != null)
-        {
-            wattsPanel.SetActive(next == Phase.Watts);
-        }
-        if (voltagePanel != null)
-        {
-            voltagePanel.SetActive(next == Phase.Voltage);
+            cablesPanel.SetActive(nova == Phase.Cables);
         }
 
         if (phaseLabel != null)
         {
-            phaseLabel.text = PhaseName(next);
+            phaseLabel.text = nova == Phase.Cables ? "FASE 1 / CABLES" : "RESULTAT";
         }
 
-        if (next == Phase.Cables)
+        if (nova == Phase.Cables)
         {
-            SetCablesInteractable(true);
-            if (cableProgressLabel != null)
-            {
-                cableProgressLabel.text = connectedCables + "/" + (cables != null ? cables.Length : 4);
-            }
-        }
-        else if (next == Phase.Watts)
-        {
-            if (wattPanel != null)
-            {
-                wattPanel.BeginPanel();
-            }
-        }
-        else if (next == Phase.Voltage)
-        {
-            if (voltagePhase != null)
-            {
-                voltagePhase.BeginPhase();
-            }
+            ActivarCables(true);
+            ActualitzarProgresCables();
         }
     }
 
-    private void ResetCables()
+    private void ReiniciarCables()
     {
-        connectedCables = 0;
+        cablesConnectats = 0;
 
         if (cables != null)
         {
@@ -217,18 +165,15 @@ public class PSUMiniGameManager : MonoBehaviour
             {
                 if (cables[i] != null)
                 {
-                    cables[i].ResetCable();
+                    cables[i].ReiniciarCable();
                 }
             }
         }
 
-        if (cableProgressLabel != null)
-        {
-            cableProgressLabel.text = "0/" + (cables != null ? cables.Length : 4);
-        }
+        ActualitzarProgresCables();
     }
 
-    private void SetCablesInteractable(bool value)
+    private void ActivarCables(bool valor)
     {
         if (cables == null)
         {
@@ -239,310 +184,146 @@ public class PSUMiniGameManager : MonoBehaviour
         {
             if (cables[i] != null)
             {
-                cables[i].SetInteractable(value);
+                cables[i].EstablirInteractuable(valor);
             }
         }
     }
 
-    public void NotifyCableConnected()
+    public void NotificarCableConnectat()
     {
-        if (!running || phase != Phase.Cables)
+        if (!enMarxa || fase != Phase.Cables)
         {
             return;
         }
 
-        connectedCables++;
+        cablesConnectats++;
+        ActualitzarProgresCables();
+        EstablirMissatge("Cable connectat correctament.");
+        ActualitzarHud();
 
-        if (cableProgressLabel != null)
+        if (cablesConnectats >= TotalCables)
         {
-            cableProgressLabel.text = connectedCables + "/" + cables.Length;
-        }
-
-        SetStatus("Cable connectat correctament.");
-        UpdateHud();
-
-        if (connectedCables >= cables.Length)
-        {
-            StartCoroutine(AdvanceToWatts());
+            StartCoroutine(FinalitzarAmbRetard());
         }
     }
 
-    public void NotifyCableMismatch(Vector2 screenPosition)
+    public void NotificarEncaixIncorrecte(Vector2 posicioPantalla)
     {
-        if (!running || phase != Phase.Cables)
+        if (!enMarxa || fase != Phase.Cables)
         {
             return;
         }
 
-        RegisterError(screenPosition, "Encaix incorrecte! Espurna i error.");
+        RegistrarError(posicioPantalla, "Encaix incorrecte! Espurna i error.");
     }
 
-    private IEnumerator AdvanceToWatts()
+    private IEnumerator FinalitzarAmbRetard()
     {
-        SetCablesInteractable(false);
-        SetStatus("Tots els cables connectats. Calcula el consum.");
+        enMarxa = false;
+        ActivarCables(false);
+        EstablirMissatge("Tots els cables connectats. Calculant certificació...");
         yield return new WaitForSeconds(transitionDelay);
-
-        if (!running)
-        {
-            yield break;
-        }
-
-        SetPhase(Phase.Watts);
+        FinalitzarMinijoc();
     }
 
-    public void SubmitPsuChoice(int watts)
+    public void FinalitzarMinijoc()
     {
-        if (!running || phase != Phase.Watts)
+        if (fase == Phase.Resultat)
         {
             return;
         }
 
-        if (watts == 450)
-        {
-            RegisterError(new Vector2(Screen.width * 0.5f, Screen.height * 0.5f),
-                "450 W: el sistema s'apaga. Cal mes potencia.");
-            penaltySeconds += psu450PenaltySeconds;
-            return;
-        }
+        enMarxa = false;
+        CanviarFase(Phase.Resultat);
 
-        selectedPsuWatts = watts;
-
-        if (watts == 850)
-        {
-            penaltySeconds += psu850PenaltySeconds;
-            SetStatus("850 W: funciona, pero es sobredimensionada (+20 s).");
-        }
-        else
-        {
-            SetStatus("650 W: eficiencia optima.");
-        }
-
-        if (wattPanel != null)
-        {
-            wattPanel.LockPanel();
-        }
-
-        StartCoroutine(AdvanceToVoltage());
-    }
-
-    private IEnumerator AdvanceToVoltage()
-    {
-        yield return new WaitForSeconds(transitionDelay);
-
-        if (!running)
-        {
-            yield break;
-        }
-
-        SetPhase(Phase.Voltage);
-    }
-
-    public void NotifyVoltageHit(int hits, int required)
-    {
-        if (!running || phase != Phase.Voltage)
-        {
-            return;
-        }
-
-        SetStatus("Senyal aplanat: " + hits + "/" + required + ".");
-    }
-
-    public void NotifyVoltageMiss(Vector2 screenPosition)
-    {
-        if (!running || phase != Phase.Voltage)
-        {
-            return;
-        }
-
-        voltageFailures++;
-        RegisterError(screenPosition, "Fora de la banda verda (" + voltageFailures + "/" + maxVoltageFailures + ").");
-
-        if (running && voltageFailures >= maxVoltageFailures)
-        {
-            StartCoroutine(ShortCircuit());
-        }
-    }
-
-    public void NotifyVoltageCompleted()
-    {
-        if (!running || phase != Phase.Voltage)
-        {
-            return;
-        }
-
-        StartCoroutine(FinishAfterDelay());
-    }
-
-    private IEnumerator ShortCircuit()
-    {
-        running = false;
-
-        if (voltagePhase != null)
-        {
-            voltagePhase.SetInteractable(false);
-        }
-
-        SetStatus("CURTCIRCUIT! Reiniciant la fase de senyal...");
-        yield return new WaitForSeconds(1.2f);
-
-        voltageFailures = 0;
-
-        if (voltagePhase != null)
-        {
-            voltagePhase.ResetPhase();
-        }
-
-        running = true;
-        SetPhase(Phase.Voltage);
-        SetStatus("Fase reiniciada. Torna a aplanar el senyal.");
-        UpdateHud();
-    }
-
-    private IEnumerator FinishAfterDelay()
-    {
-        running = false;
-
-        if (voltagePhase != null)
-        {
-            voltagePhase.SetInteractable(false);
-        }
-
-        SetStatus("Senyal estabilitzat! Calculant certificacio...");
-        yield return new WaitForSeconds(1f);
-
-        FinishMinigame();
-    }
-
-    public void FinishMinigame()
-    {
-        if (phase == Phase.Result)
-        {
-            return;
-        }
-
-        running = false;
-        SetPhase(Phase.Result);
-
-        PSUGrade grade = CalculateGrade(TotalTime, errors, selectedPsuWatts);
+        PSUGrade nota = CalcularNota(tempsTranscorregut, errors);
 
         if (GameManager.instance != null)
         {
-            GameManager.instance.SetPsuResult(grade, selectedPsuWatts);
+            GameManager.instance.SetPsuResult(nota);
         }
 
         if (resultUI != null)
         {
-            int loadWatts = wattPanel != null ? wattPanel.TotalWatts : 475;
-            resultUI.ShowResult(grade, TotalTime, errors, selectedPsuWatts, loadWatts);
+            resultUI.MostrarResultat(nota, tempsTranscorregut, errors);
         }
     }
 
-    public PSUGrade CalculateGrade(float time, int errorCount, int psuWatts)
+    // La nota depèn del temps i dels errors comesos.
+    public PSUGrade CalcularNota(float temps, int nombreErrors)
     {
-        if (errorCount <= goldMaxErrors && time <= goldTime)
+        if (nombreErrors <= goldMaxErrors && temps <= goldTime)
         {
-            return PSUGrade.Gold;
+            return PSUGrade.Or;
         }
 
-        if (errorCount <= silverMaxErrors && time <= silverTime)
+        if (nombreErrors <= silverMaxErrors && temps <= silverTime)
         {
-            return PSUGrade.Silver;
+            return PSUGrade.Plata;
         }
 
         return PSUGrade.Bronze;
     }
 
-    public void RegisterError(Vector2 screenPosition, string message)
+    public void RegistrarError(Vector2 posicioPantalla, string missatge)
     {
-        if (!running)
+        if (!enMarxa)
         {
             return;
         }
 
         errors++;
-        SetStatus(message);
-        StartCoroutine(FlashError(screenPosition));
-        UpdateHud();
+        EstablirMissatge(missatge);
+        StartCoroutine(FerEspurna(posicioPantalla));
+        ActualitzarHud();
 
         if (errors >= maxErrors)
         {
-            running = false;
-            StartCoroutine(TriggerBsod());
+            enMarxa = false;
+            StartCoroutine(MostrarPantallaBlava());
         }
     }
 
-    private IEnumerator TriggerBsod()
+    private IEnumerator MostrarPantallaBlava()
     {
-        running = false;
+        enMarxa = false;
+        ActivarCables(false);
 
-        if (voltagePhase != null)
-        {
-            voltagePhase.SetInteractable(false);
-        }
-        SetCablesInteractable(false);
-
-        if (wattPanel != null)
-        {
-            wattPanel.LockPanel();
-        }
         if (resultUI != null)
         {
-            resultUI.ShowBsod(errors);
+            resultUI.MostrarPantallaBlava(errors);
         }
 
         yield return new WaitForSeconds(2.4f);
 
         if (resultUI != null)
         {
-            resultUI.Hide();
+            resultUI.Amagar();
         }
 
-        RestartCurrentPhaseAfterBsod();
-    }
-
-    private void RestartCurrentPhaseAfterBsod()
-    {
         errors = 0;
-        voltageFailures = 0;
-        running = true;
+        cablesConnectats = 0;
+        ReiniciarCables();
 
-        if (phase == Phase.Cables)
-        {
-            ResetCables();
-            SetPhase(Phase.Cables);
-        }
-        else if (phase == Phase.Watts)
-        {
-            if (wattPanel != null)
-            {
-                wattPanel.ResetPanel();
-            }
-            SetPhase(Phase.Watts);
-        }
-        else if (phase == Phase.Voltage)
-        {
-            if (voltagePhase != null)
-            {
-                voltagePhase.ResetPhase();
-            }
-            SetPhase(Phase.Voltage);
-        }
-        else
-        {
-            BeginMinigame();
-            return;
-        }
-
-        SetStatus("Sistema reiniciat. Torna-ho a provar.");
-        UpdateHud();
+        enMarxa = true;
+        CanviarFase(Phase.Cables);
+        EstablirMissatge("Sistema reiniciat. Torna-ho a provar.");
+        ActualitzarHud();
     }
 
-    private void UpdateHud()
+    private void ActualitzarProgresCables()
+    {
+        if (cableProgressLabel != null)
+        {
+            cableProgressLabel.text = cablesConnectats + "/" + TotalCables;
+        }
+    }
+
+    private void ActualitzarHud()
     {
         if (timerLabel != null)
         {
-            timerLabel.text = FormatTime(TotalTime);
+            timerLabel.text = FormatarTemps(tempsTranscorregut);
         }
 
         if (errorLabel != null)
@@ -562,17 +343,17 @@ public class PSUMiniGameManager : MonoBehaviour
         }
     }
 
-    private void SetStatus(string message)
+    private void EstablirMissatge(string missatge)
     {
         if (statusLabel != null)
         {
-            statusLabel.text = message;
+            statusLabel.text = missatge;
         }
     }
 
-    private IEnumerator FlashError(Vector2 screenPosition)
+    private IEnumerator FerEspurna(Vector2 posicioPantalla)
     {
-        SpawnSpark(screenPosition);
+        CrearEspurna(posicioPantalla);
 
         if (errorFlash == null)
         {
@@ -585,60 +366,60 @@ public class PSUMiniGameManager : MonoBehaviour
         while (t < flashDuration)
         {
             t += Time.unscaledDeltaTime;
-            float alpha = Mathf.Lerp(0.32f, 0f, t / flashDuration);
-            errorFlash.color = new Color(errorColor.r, errorColor.g, errorColor.b, alpha);
+            float alfa = Mathf.Lerp(0.32f, 0f, t / flashDuration);
+            errorFlash.color = new Color(errorColor.r, errorColor.g, errorColor.b, alfa);
             yield return null;
         }
 
         errorFlash.gameObject.SetActive(false);
     }
 
-    private void SpawnSpark(Vector2 screenPosition)
+    private void CrearEspurna(Vector2 posicioPantalla)
     {
         if (sparkLayer == null)
         {
             return;
         }
 
-        GameObject spark = new GameObject("Spark", typeof(RectTransform), typeof(Image));
-        spark.transform.SetParent(sparkLayer, false);
+        GameObject espurna = new GameObject("Espurna", typeof(RectTransform), typeof(Image));
+        espurna.transform.SetParent(sparkLayer, false);
 
-        RectTransform sparkRect = spark.GetComponent<RectTransform>();
-        sparkRect.sizeDelta = new Vector2(22f, 22f);
-        sparkRect.localRotation = Quaternion.Euler(0f, 0f, 45f);
+        RectTransform rect = espurna.GetComponent<RectTransform>();
+        rect.sizeDelta = new Vector2(22f, 22f);
+        rect.localRotation = Quaternion.Euler(0f, 0f, 45f);
 
-        Image sparkImage = spark.GetComponent<Image>();
-        sparkImage.raycastTarget = false;
-        sparkImage.color = new Color(1f, 0.85f, 0.15f, 1f);
+        Image imatge = espurna.GetComponent<Image>();
+        imatge.raycastTarget = false;
+        imatge.color = new Color(1f, 0.85f, 0.15f, 1f);
 
-        Vector2 localPosition;
-        Camera eventCamera = GetEventCamera();
+        Vector2 posicioLocal;
 
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(sparkLayer, screenPosition, eventCamera, out localPosition))
+        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+            sparkLayer, posicioPantalla, ObtenirCamera(), out posicioLocal))
         {
-            sparkRect.anchoredPosition = localPosition;
+            rect.anchoredPosition = posicioLocal;
         }
 
-        StartCoroutine(AnimateSpark(sparkRect, sparkImage));
+        StartCoroutine(AnimarEspurna(rect, imatge));
     }
 
-    private IEnumerator AnimateSpark(RectTransform sparkRect, Image sparkImage)
+    private IEnumerator AnimarEspurna(RectTransform rect, Image imatge)
     {
         float t = 0f;
 
         while (t < 0.35f)
         {
             t += Time.unscaledDeltaTime;
-            float progress = t / 0.35f;
-            sparkRect.localScale = Vector3.one * (1f + progress * 1.6f);
-            sparkImage.color = new Color(1f, 0.85f, 0.15f, 1f - progress);
+            float progres = t / 0.35f;
+            rect.localScale = Vector3.one * (1f + progres * 1.6f);
+            imatge.color = new Color(1f, 0.85f, 0.15f, 1f - progres);
             yield return null;
         }
 
-        Destroy(sparkRect.gameObject);
+        Destroy(rect.gameObject);
     }
 
-    private Camera GetEventCamera()
+    private Camera ObtenirCamera()
     {
         if (uiCanvas != null && uiCanvas.renderMode != RenderMode.ScreenSpaceOverlay)
         {
@@ -648,25 +429,10 @@ public class PSUMiniGameManager : MonoBehaviour
         return null;
     }
 
-    private string PhaseName(Phase value)
+    private string FormatarTemps(float temps)
     {
-        switch (value)
-        {
-            case Phase.Cables:
-                return "FASE 1 / CABLES";
-            case Phase.Watts:
-                return "FASE 2 / POTENCIA";
-            case Phase.Voltage:
-                return "FASE 3 / SENYAL AC a DC";
-            default:
-                return "RESULTAT";
-        }
-    }
-
-    private string FormatTime(float time)
-    {
-        int minutes = Mathf.FloorToInt(time / 60f);
-        int seconds = Mathf.FloorToInt(time % 60f);
-        return minutes.ToString("00") + ":" + seconds.ToString("00");
+        int minuts = Mathf.FloorToInt(temps / 60f);
+        int segons = Mathf.FloorToInt(temps % 60f);
+        return minuts.ToString("00") + ":" + segons.ToString("00");
     }
 }
