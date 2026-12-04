@@ -30,14 +30,12 @@ public class CameraController : MonoBehaviour {
     // Use this for initialization
     void Start () {
         //posa el target allà on tenim el jugador, busquem el controlador (l'script)
+        target = GameObject.FindGameObjectWithTag("Player");
 
         Debug.Log("CameraController:: Background (min/max) (" + backgroundMap.localBounds.min + "/" + backgroundMap.localBounds.max + ")");
 
         //posicionem inicialment la camera al mig del mapa
-        transform.position = new Vector3(
-            (backgroundMap.localBounds.max.x + backgroundMap.localBounds.min.x) / 2,
-            (backgroundMap.localBounds.max.y + backgroundMap.localBounds.min.y) / 2,
-            transform.position.z
+        transform.position = new Vector3(target.transform.position.x, target.transform.position.y, transform.position.z
         );
         Debug.Log("CameraController:: InitialPos: " + transform.position);
 
@@ -55,13 +53,20 @@ public class CameraController : MonoBehaviour {
 
         //calculem els límits per on es pot moure el centre de la camara, que seran
         // les mides del mapa restant la meitat de la mida de la camara   
-        float leftBound = (float)(camHalfWidth - backgroundMap.size.x / 2.0f);
-        float rightBound = (float)(backgroundMap.size.x / 2.0f - camHalfWidth);
-        float bottomBound = (float)(camHalfHeight - backgroundMap.size.y / 2.0f);
-        float topBound = (float)(backgroundMap.size.y / 2.0f - camHalfHeight);
+        Bounds mapBounds = backgroundMap.localBounds;
+        Vector3 mapMin = backgroundMap.transform.TransformPoint(mapBounds.min);
+        Vector3 mapMax = backgroundMap.transform.TransformPoint(mapBounds.max);
 
-        bottomLeftCamLimit = transform.position + new Vector3(leftBound, bottomBound, 0f);
-        topRightCamLimit = transform.position + new Vector3(rightBound, topBound, 0f);
+        bottomLeftCamLimit = new Vector3(mapMin.x + camHalfWidth, mapMin.y + camHalfHeight, transform.position.z);
+        topRightCamLimit = new Vector3(mapMax.x - camHalfWidth, mapMax.y - camHalfHeight, transform.position.z);
+
+        //float leftBound = (float)(camHalfWidth - backgroundMap.size.x / 2.0f);
+        //float rightBound = (float)(backgroundMap.size.x / 2.0f - camHalfWidth);
+        //float bottomBound = (float)(camHalfHeight - backgroundMap.size.y / 2.0f);
+        //float topBound = (float)(backgroundMap.size.y / 2.0f - camHalfHeight);
+
+        //bottomLeftCamLimit = transform.position + new Vector3(leftBound, bottomBound, 0f);
+        //topRightCamLimit = transform.position + new Vector3(rightBound, topBound, 0f);
         Debug.Log("CameraController:: CameraLimits (min/max): (" + bottomLeftCamLimit + "/" + topRightCamLimit + ")");
 
 
