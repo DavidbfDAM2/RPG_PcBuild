@@ -19,47 +19,51 @@ public class PSUTierDisplay : MonoBehaviour
 
     public void Actualitzar()
     {
-        if (label == null)
+        if (label != null)
         {
-            return;
-        }
+            if (GameManager.instance == null || !GameManager.instance.hasPSU)
+            {
+                label.text = pendingText;
+                label.color = pendingColor;
+            }
+            else
+            {
+                PSUGrade nota = GameManager.instance.psuTier;
+                label.text = "PSU: " + NomNota(nota);
 
-        if (GameManager.instance == null || !GameManager.instance.hasPSU)
-        {
-            label.text = pendingText;
-            label.color = pendingColor;
-            return;
-        }
-
-        PSUGrade nota = GameManager.instance.psuTier;
-        label.text = "PSU: " + NomNota(nota);
-
-        if (nota == PSUGrade.Or)
-        {
-            label.color = goldColor;
-        }
-        else if (nota == PSUGrade.Plata)
-        {
-            label.color = silverColor;
-        }
-        else
-        {
-            label.color = bronzeColor;
+                if (nota == PSUGrade.Or)
+                {
+                    label.color = goldColor;
+                }
+                else if (nota == PSUGrade.Plata)
+                {
+                    label.color = silverColor;
+                }
+                else
+                {
+                    label.color = bronzeColor;
+                }
+            }
         }
     }
 
     private static string NomNota(PSUGrade nota)
     {
-        switch (nota)
+        string nom = "pendent";
+
+        if (nota == PSUGrade.Or)
         {
-            case PSUGrade.Or:
-                return "Or";
-            case PSUGrade.Plata:
-                return "Plata";
-            case PSUGrade.Bronze:
-                return "Bronze";
-            default:
-                return "pendent";
+            nom = "Or";
         }
+        else if (nota == PSUGrade.Plata)
+        {
+            nom = "Plata";
+        }
+        else if (nota == PSUGrade.Bronze)
+        {
+            nom = "Bronze";
+        }
+
+        return nom;
     }
 }

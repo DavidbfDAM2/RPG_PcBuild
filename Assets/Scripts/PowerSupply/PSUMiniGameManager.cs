@@ -84,17 +84,15 @@ public class PSUMiniGameManager : MonoBehaviour
 
     private void Update()
     {
-        if (!enMarxa)
+        if (enMarxa)
         {
-            return;
-        }
+            if (iniciat)
+            {
+                tempsTranscorregut += Time.deltaTime;
+            }
 
-        if (iniciat)
-        {
-            tempsTranscorregut += Time.deltaTime;
+            ActualitzarHud();
         }
-
-        ActualitzarHud();
     }
 
     private void OnDestroy()
@@ -175,46 +173,40 @@ public class PSUMiniGameManager : MonoBehaviour
 
     private void ActivarCables(bool valor)
     {
-        if (cables == null)
+        if (cables != null)
         {
-            return;
-        }
-
-        for (int i = 0; i < cables.Length; i++)
-        {
-            if (cables[i] != null)
+            for (int i = 0; i < cables.Length; i++)
             {
-                cables[i].EstablirInteractuable(valor);
+                if (cables[i] != null)
+                {
+                    cables[i].EstablirInteractuable(valor);
+                }
             }
         }
     }
 
     public void NotificarCableConnectat()
     {
-        if (!enMarxa || fase != Phase.Cables)
+        if (enMarxa && fase == Phase.Cables)
         {
-            return;
-        }
+            cablesConnectats++;
+            ActualitzarProgresCables();
+            EstablirMissatge("Cable connectat correctament.");
+            ActualitzarHud();
 
-        cablesConnectats++;
-        ActualitzarProgresCables();
-        EstablirMissatge("Cable connectat correctament.");
-        ActualitzarHud();
-
-        if (cablesConnectats >= TotalCables)
-        {
-            StartCoroutine(FinalitzarAmbRetard());
+            if (cablesConnectats >= TotalCables)
+            {
+                StartCoroutine(FinalitzarAmbRetard());
+            }
         }
     }
 
     public void NotificarEncaixIncorrecte(Vector2 posicioPantalla)
     {
-        if (!enMarxa || fase != Phase.Cables)
+        if (enMarxa && fase == Phase.Cables)
         {
-            return;
+            RegistrarError(posicioPantalla, "Encaix incorrecte! Espurna i error.");
         }
-
-        RegistrarError(posicioPantalla, "Encaix incorrecte! Espurna i error.");
     }
 
     private IEnumerator FinalitzarAmbRetard()
@@ -228,59 +220,56 @@ public class PSUMiniGameManager : MonoBehaviour
 
     public void FinalitzarMinijoc()
     {
-        if (fase == Phase.Resultat)
+        if (fase != Phase.Resultat)
         {
-            return;
-        }
+            enMarxa = false;
+            CanviarFase(Phase.Resultat);
 
-        enMarxa = false;
-        CanviarFase(Phase.Resultat);
+            PSUGrade nota = CalcularNota(tempsTranscorregut, errors);
 
-        PSUGrade nota = CalcularNota(tempsTranscorregut, errors);
+            if (GameManager.instance != null)
+            {
+                GameManager.instance.SetPsuResult(nota);
+            }
 
-        if (GameManager.instance != null)
-        {
-            GameManager.instance.SetPsuResult(nota);
-        }
-
-        if (resultUI != null)
-        {
-            resultUI.MostrarResultat(nota, tempsTranscorregut, errors);
+            if (resultUI != null)
+            {
+                resultUI.MostrarResultat(nota, tempsTranscorregut, errors);
+            }
         }
     }
 
     // La nota depèn del temps i dels errors comesos.
     public PSUGrade CalcularNota(float temps, int nombreErrors)
     {
+        PSUGrade nota = PSUGrade.Bronze;
+
         if (nombreErrors <= goldMaxErrors && temps <= goldTime)
         {
-            return PSUGrade.Or;
+            nota = PSUGrade.Or;
         }
-
-        if (nombreErrors <= silverMaxErrors && temps <= silverTime)
+        else if (nombreErrors <= silverMaxErrors && temps <= silverTime)
         {
-            return PSUGrade.Plata;
+            nota = PSUGrade.Plata;
         }
 
-        return PSUGrade.Bronze;
+        return nota;
     }
 
     public void RegistrarError(Vector2 posicioPantalla, string missatge)
     {
-        if (!enMarxa)
+        if (enMarxa)
         {
-            return;
-        }
+            errors++;
+            EstablirMissatge(missatge);
+            StartCoroutine(FerEspurna(posicioPantalla));
+            ActualitzarHud();
 
-        errors++;
-        EstablirMissatge(missatge);
-        StartCoroutine(FerEspurna(posicioPantalla));
-        ActualitzarHud();
-
-        if (errors >= maxErrors)
-        {
-            enMarxa = false;
-            StartCoroutine(MostrarPantallaBlava());
+            if (errors >= maxErrors)
+            {
+                enMarxa = false;
+                StartCoroutine(MostrarPantallaBlava());
+            }
         }
     }
 
@@ -355,52 +344,48 @@ public class PSUMiniGameManager : MonoBehaviour
     {
         CrearEspurna(posicioPantalla);
 
-        if (errorFlash == null)
+        if (errorFlash != null)
         {
-            yield break;
+            errorFlash.gameObject.SetActive(true);
+            float t = 0f;
+
+            while (t < flashDuration)
+            {
+                t += Time.unscaledDeltaTime;
+                float alfa = Mathf.Lerp(0.32f, 0f, t / flashDuration);
+                errorFlash.color = new Color(errorColor.r, errorColor.g, errorColor.b, alfa);
+                yield return null;
+            }
+
+            errorFlash.gameObject.SetActive(false);
         }
-
-        errorFlash.gameObject.SetActive(true);
-        float t = 0f;
-
-        while (t < flashDuration)
-        {
-            t += Time.unscaledDeltaTime;
-            float alfa = Mathf.Lerp(0.32f, 0f, t / flashDuration);
-            errorFlash.color = new Color(errorColor.r, errorColor.g, errorColor.b, alfa);
-            yield return null;
-        }
-
-        errorFlash.gameObject.SetActive(false);
     }
 
     private void CrearEspurna(Vector2 posicioPantalla)
     {
-        if (sparkLayer == null)
+        if (sparkLayer != null)
         {
-            return;
+            GameObject espurna = new GameObject("Espurna", typeof(RectTransform), typeof(Image));
+            espurna.transform.SetParent(sparkLayer, false);
+
+            RectTransform rect = espurna.GetComponent<RectTransform>();
+            rect.sizeDelta = new Vector2(22f, 22f);
+            rect.localRotation = Quaternion.Euler(0f, 0f, 45f);
+
+            Image imatge = espurna.GetComponent<Image>();
+            imatge.raycastTarget = false;
+            imatge.color = new Color(1f, 0.85f, 0.15f, 1f);
+
+            Vector2 posicioLocal;
+
+            if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                sparkLayer, posicioPantalla, ObtenirCamera(), out posicioLocal))
+            {
+                rect.anchoredPosition = posicioLocal;
+            }
+
+            StartCoroutine(AnimarEspurna(rect, imatge));
         }
-
-        GameObject espurna = new GameObject("Espurna", typeof(RectTransform), typeof(Image));
-        espurna.transform.SetParent(sparkLayer, false);
-
-        RectTransform rect = espurna.GetComponent<RectTransform>();
-        rect.sizeDelta = new Vector2(22f, 22f);
-        rect.localRotation = Quaternion.Euler(0f, 0f, 45f);
-
-        Image imatge = espurna.GetComponent<Image>();
-        imatge.raycastTarget = false;
-        imatge.color = new Color(1f, 0.85f, 0.15f, 1f);
-
-        Vector2 posicioLocal;
-
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
-            sparkLayer, posicioPantalla, ObtenirCamera(), out posicioLocal))
-        {
-            rect.anchoredPosition = posicioLocal;
-        }
-
-        StartCoroutine(AnimarEspurna(rect, imatge));
     }
 
     private IEnumerator AnimarEspurna(RectTransform rect, Image imatge)
@@ -421,12 +406,14 @@ public class PSUMiniGameManager : MonoBehaviour
 
     private Camera ObtenirCamera()
     {
+        Camera camera = null;
+
         if (uiCanvas != null && uiCanvas.renderMode != RenderMode.ScreenSpaceOverlay)
         {
-            return uiCanvas.worldCamera;
+            camera = uiCanvas.worldCamera;
         }
 
-        return null;
+        return camera;
     }
 
     private string FormatarTemps(float temps)

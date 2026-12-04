@@ -59,11 +59,14 @@ public static class PSUMiniGameSceneBuilder
 
     private static void BuildScene()
     {
-        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+        if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
         {
-            return;
+            BuildSceneContents();
         }
+    }
 
+    private static void BuildSceneContents()
+    {
         Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 
         CreateCamera();
@@ -361,11 +364,14 @@ public static class PSUMiniGameSceneBuilder
 
     private static void AddWorldDoor()
     {
-        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+        if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
         {
-            return;
+            AddWorldDoorContents();
         }
+    }
 
+    private static void AddWorldDoorContents()
+    {
         Scene scene = EditorSceneManager.OpenScene(WorldScenePath, OpenSceneMode.Single);
 
         GameObject gpuDoor = GameObject.Find("AreaDoorGPU");
@@ -375,38 +381,42 @@ public static class PSUMiniGameSceneBuilder
         {
             GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(DoorPrefabPath);
 
-            if (prefab == null)
+            if (prefab != null)
+            {
+                psuDoor = (GameObject)PrefabUtility.InstantiatePrefab(prefab, scene);
+                psuDoor.name = "AreaDoorPSU";
+            }
+            else
             {
                 Debug.LogError("No s'ha trobat el prefab " + DoorPrefabPath);
-                return;
+            }
+        }
+
+        if (psuDoor != null)
+        {
+            if (gpuDoor != null)
+            {
+                psuDoor.transform.position = gpuDoor.transform.position + new Vector3(2.4f, 0f, 0f);
+                psuDoor.transform.rotation = gpuDoor.transform.rotation;
+                psuDoor.transform.localScale = gpuDoor.transform.localScale;
             }
 
-            psuDoor = (GameObject)PrefabUtility.InstantiatePrefab(prefab, scene);
-            psuDoor.name = "AreaDoorPSU";
-        }
+            AreaExit exit = psuDoor.GetComponentInChildren<AreaExit>(true);
 
-        if (gpuDoor != null)
-        {
-            psuDoor.transform.position = gpuDoor.transform.position + new Vector3(2.4f, 0f, 0f);
-            psuDoor.transform.rotation = gpuDoor.transform.rotation;
-            psuDoor.transform.localScale = gpuDoor.transform.localScale;
-        }
+            if (exit != null)
+            {
+                exit.areaToLoad = "PowerSuply";
+                exit.areaJointPoint = "PSUDoor";
+            }
+            else
+            {
+                Debug.LogWarning("El prefab de la porta no te cap component AreaExit.");
+            }
 
-        AreaExit exit = psuDoor.GetComponentInChildren<AreaExit>(true);
-
-        if (exit != null)
-        {
-            exit.areaToLoad = "PowerSuply";
-            exit.areaJointPoint = "PSUDoor";
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene);
+            Debug.Log("Porta PSU afegida a Test2. Mou-la si cal ajustar la posicio.");
         }
-        else
-        {
-            Debug.LogWarning("El prefab de la porta no te cap component AreaExit.");
-        }
-
-        EditorSceneManager.MarkSceneDirty(scene);
-        EditorSceneManager.SaveScene(scene);
-        Debug.Log("Porta PSU afegida a Test2. Mou-la si cal ajustar la posicio.");
     }
 
     private static void CreateTierBadgePrefab()

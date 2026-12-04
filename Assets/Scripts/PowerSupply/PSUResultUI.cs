@@ -135,17 +135,22 @@ public class PSUResultUI : MonoBehaviour
 
     private static string NomNota(PSUGrade nota)
     {
-        switch (nota)
+        string nom = "Pendent";
+
+        if (nota == PSUGrade.Or)
         {
-            case PSUGrade.Or:
-                return "Or";
-            case PSUGrade.Plata:
-                return "Plata";
-            case PSUGrade.Bronze:
-                return "Bronze";
-            default:
-                return "Pendent";
+            nom = "Or";
         }
+        else if (nota == PSUGrade.Plata)
+        {
+            nom = "Plata";
+        }
+        else if (nota == PSUGrade.Bronze)
+        {
+            nom = "Bronze";
+        }
+
+        return nom;
     }
 
     private string FormatarTemps(float temps)
