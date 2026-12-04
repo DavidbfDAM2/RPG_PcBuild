@@ -20,5 +20,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GraphicsCard/GeometryGame.unity
     guid: 4092d5abdaaa7a641a092a35a112d6b9
+  - enabled: 1
+    path: Assets/Scenes/Final_PCBuild/PcBuild_Workshop.unity
+    guid: 6431ffb162cea63458edcdc7e2fe1112
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
