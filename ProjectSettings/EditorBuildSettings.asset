@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GraphicsCard/Graphics_Card_Room.unity
     guid: 46bd5cf75176d584d9b10b769b857a82
+  - enabled: 1
+    path: Assets/Scenes/SSD/SSD_Room.unity
+    guid: 5d55c85612de9f2419f31117b30ff602
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
