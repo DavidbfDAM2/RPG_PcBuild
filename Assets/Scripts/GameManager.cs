@@ -6,18 +6,23 @@ public class GameManager : MonoBehaviour
 
     public static GameManager instance;
 
+    // Estat del minijoc de la font d'alimentacio (PSU)
+    public bool hasPSU = false;
+    public int psuWatts = 0;
+    public PSUGrade psuTier = PSUGrade.None;
+
     [SerializeField]
     GameObject player;
 
-    //el punt d'unió entre dues àrees. És com un teletransportador, un punt que 
-    // existeix a les dues àrees i que farem servir per canviar d'una a una altra.
+    //el punt d'uniÃ³ entre dues Ã rees. Ã‰s com un teletransportador, un punt que 
+    // existeix a les dues Ã rees i que farem servir per canviar d'una a una altra.
     public string areaJointPoint;
 
     //per controlar la darrera escena quan transitem cap un Screen, la que deixem enrera
     private string lastArea;
     private Vector3 lastPositionPlayer;
 
-    //Per controlar els límits per on ens podem moure
+    //Per controlar els lÃ­mits per on ens podem moure
     public Vector3 bottomLeftLimit;
     public Vector3 topRightLimit;
 
@@ -45,7 +50,7 @@ public class GameManager : MonoBehaviour
     {
         
     }
-    // Guarda la darrera posició del jugador a l'escena
+    // Guarda la darrera posiciÃ³ del jugador a l'escena
     public void SetLastArea(string area)
     {
         lastArea = area;
@@ -53,13 +58,13 @@ public class GameManager : MonoBehaviour
         Debug.Log("PlayerController:: Guardem la darrera Area on hem estat: " + lastArea);
     }
 
-    //Recupera la darrera àrea emmagatzemada on ha estat el Player
+    //Recupera la darrera Ã rea emmagatzemada on ha estat el Player
     public string GetLastArea()
     {
         return lastArea;
     }
 
-    //Recupera la darrera posició emmagatzemada
+    //Recupera la darrera posiciÃ³ emmagatzemada
     public Vector3 GetLastPosition()
     {
         return lastPositionPlayer;
@@ -75,5 +80,13 @@ public class GameManager : MonoBehaviour
     public GameObject CreatePlayer()
     {
         return Instantiate(player, lastPositionPlayer,Quaternion.identity);
+    }
+
+    // Desa el resultat del minijoc PSU perque l'escena final de muntatge el pugui mostrar.
+    public void SetPsuResult(PSUGrade tier, int watts)
+    {
+        hasPSU = true;
+        psuTier = tier;
+        psuWatts = watts;
     }
 }
