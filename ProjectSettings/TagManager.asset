@@ -2,9 +2,10 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags:
   - BackgroundMap
+  - collisions
   layers:
   - Default
   - TransparentFX
@@ -48,3 +49,5 @@ TagManager:
   - name: Player
     uniqueID: 455733997
     locked: 0
+  m_RenderingLayers:
+  - Default
