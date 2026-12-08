@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 
 
@@ -10,32 +11,32 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         public InteractionZone interactionZone;
         public Animator zoneIndicator;
     }
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences cpuStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences vramStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences geometryStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences texturesColorsStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences lightingShadowsStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private ZoneReferences screenStation;
-    
-    [SerializeField] 
+
+    [SerializeField]
     private GameObject outputPackage;
-    
+
     private const string ACTIVEZONEPARAMETER = "ZonaActiva";
-    enum RoomStage 
+    enum RoomStage
     {
-        pickupOrder, 
+        pickupOrder,
         searchGeometry,
         playGeometry,
         playTexturesColors,
@@ -44,76 +45,144 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         sendingOrder,
         orderDelivered
     };
-    
+
     private RoomStage currentStage = RoomStage.pickupOrder;
+
+    // bools per controlar les escenes obertes/tancades i per conservar els resultats
+    bool geometryGameOpen = false;
+    bool geometryGameClosing = false;
+    bool geometryCompletedOnExit = false;
 
     // la llum guia al jugador fins a la zona de recollida de l'encarreg de la CPU mentre arriba el paquet
     // la recollida s'habilita quan l'animacio avisa que ha arribat
     void Start()
     {
-        cpuStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, true);    
-        vramStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, false);      
+        cpuStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, true);
+        vramStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, false);
     }
-    
+
+    private void Update()
+    {
+        if (geometryGameOpen && Input.GetKeyDown(KeyCode.Escape))
+        {
+            CancelGeometryGame();
+        }
+    }
+
     // mante la zona d'interaccio i la llum sincronitzades quan totes dues canvien alhora
     private void SetZoneState(ZoneReferences station, bool isActive)
     {
         station.interactionZone.SetActiveZone(isActive);
         station.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, isActive);
     }
-    public void OnOrderArrived() 
+    public void OnOrderArrived()
     {
-        if(currentStage == RoomStage.pickupOrder) 
+        if (currentStage == RoomStage.pickupOrder)
         {
             cpuStation.interactionZone.SetActiveZone(true);
         }
     }
-    
-    public void OnOrderCollected() 
+
+    public void OnOrderCollected()
     {
-        if(currentStage == RoomStage.pickupOrder) 
+        if (currentStage == RoomStage.pickupOrder)
         {
             SetZoneState(cpuStation, false);
             currentStage = RoomStage.searchGeometry;
             SetZoneState(vramStation, true);
-            
+
             Debug.Log("S'ha activat la següent zona");
         }
     }
-    
+
     public void OnVramInteracted()
-                                   
+
     {
-        if (currentStage == RoomStage.searchGeometry) 
+        if (currentStage == RoomStage.searchGeometry)
         {
             SetZoneState(vramStation, false);
             currentStage = RoomStage.playGeometry;
             SetZoneState(geometryStation, true);
 
             Debug.Log("Taula de geometria activada");
-        }        
+        }
     }
 
     // '...Interacted()' inicien els minijocs. '...Completed() marca la fase com a completada per avançar a la seguent
     // (ara els panells de prova s'obren des de l'Inspector amb SetActive i tenen un botó programat per marcar la fase com acabada)
     // quan els metodes '...Interacted()' obrin els minijocs reals, s'ha de treure aquesta accio a l'inspector
-    public void OnGeometryInteracted() 
+    public void OnGeometryInteracted()
     {
-        if(currentStage == RoomStage.playGeometry) 
+        if (currentStage != RoomStage.playGeometry || geometryGameOpen)
         {
-            Debug.Log("Inici del minijoc de la zona de geometria");            
+            return;
+        }
+        else
+        {
+            geometryGameOpen = true;
+            geometryStation.interactionZone.SetActiveZone(false);
+
+            // el mode additiu manté la sala GPU carregada i conserva el progrés
+            SceneManager.LoadSceneAsync("GeometryGame", LoadSceneMode.Additive);
         }
     }
 
-    public void OnGeometryCompleted() 
+    public void OnGeometryCompleted()
     {
-        if(currentStage == RoomStage.playGeometry) 
+        if (currentStage == RoomStage.playGeometry)
         {
             SetZoneState(geometryStation, false);
             currentStage = RoomStage.playTexturesColors;
             SetZoneState(texturesColorsStation, true);
-            
+
             Debug.Log("Minijoc de geometria completat");
+        }
+    }
+    // Inicia el retorn a la sala GPU
+    public void CancelGeometryGame()
+    {
+        // guarda l'escena
+        Scene geometryGame = SceneManager.GetSceneByName("GeometryGame");
+
+        // comprova si l'escena està carregada o ja s'està tancant
+        if (!geometryGame.isLoaded || geometryGameClosing)
+        {
+            return;
+        }
+        // Guarda el resultat del puzle actiu abans de descarregar l'escena
+        else
+        {
+            geometryGameClosing = true;
+
+            GeometryGameController activePuzzle = FindFirstObjectByType<GeometryGameController>();
+            
+            geometryCompletedOnExit = false;
+
+            if (activePuzzle != null)
+            {
+                geometryCompletedOnExit = activePuzzle.IsCompleted;
+                //Debug.Log(geometryCompletedOnExit); -> Per comprovar si retorna True/False
+            }
+
+            // Inicia la descàrrega de l'escena
+            AsyncOperation operation = SceneManager.UnloadSceneAsync(geometryGame);
+            // quan acaba la descàrrega avança a textures si s'ha completat, si no, reactiva geometria
+            operation.completed += OnGeometryUnloaded;
+        }
+    }
+    // reactiva la taula de geometria per reintenetar el minijoc sense avançar de fase
+    public void OnGeometryUnloaded(AsyncOperation op)
+    {
+        geometryGameOpen = false;
+        geometryGameClosing = false;
+
+        if (geometryCompletedOnExit)
+        {
+            OnGeometryCompleted();
+        }
+        else
+        {
+            geometryStation.interactionZone.SetActiveZone(true);
         }
     }
 
@@ -156,7 +225,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
             Debug.Log("Envia el paquet al monitor");
         }
     }
-    
+
     // apretar 'E' inicia l'enviament. l'escena es completa quan la caixa arriba al monitor 
     public void OnOrderDelivered()
     {
@@ -170,9 +239,9 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         }
     }
     // l'animacio avisa quan el paquet arriba al monitor. ara només amaguem la caixa; mes endavant, iniciarem l'animacio del premi
-    public void OnOrderReachedScreen() 
+    public void OnOrderReachedScreen()
     {
-        if(currentStage == RoomStage.sendingOrder) 
+        if (currentStage == RoomStage.sendingOrder)
         {
             currentStage = RoomStage.orderDelivered;
             outputPackage.SetActive(false);

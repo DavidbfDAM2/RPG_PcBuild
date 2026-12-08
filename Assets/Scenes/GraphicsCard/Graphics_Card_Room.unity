@@ -6150,7 +6150,7 @@ PrefabInstance:
     - target: {fileID: 788768364877225065, guid: d44fdc4bd23b59049876af0512812f72,
         type: 3}
       propertyPath: onInteraction.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 788768364877225065, guid: d44fdc4bd23b59049876af0512812f72,
         type: 3}
