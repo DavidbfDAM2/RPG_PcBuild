@@ -427,11 +427,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
-<<<<<<< HEAD
 --- !u!1001 &1615556131
-=======
---- !u!1001 &1362436422
->>>>>>> 10423304f3be73d40d18218d520be1da0aa69fe6
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -445,31 +441,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4639006911333638, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.x
-<<<<<<< HEAD
-      value: -0.091
-=======
-      value: -0.21
->>>>>>> 10423304f3be73d40d18218d520be1da0aa69fe6
+      value: -0.26
       objectReference: {fileID: 0}
     - target: {fileID: 4639006911333638, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.079
+      value: -1.88
       objectReference: {fileID: 0}
     - target: {fileID: 4994408696839920, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.x
-<<<<<<< HEAD
       value: -9.129
       objectReference: {fileID: 0}
     - target: {fileID: 4994408696839920, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.y
       value: -3.95
-=======
-      value: -9.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 4994408696839920, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -3.978
->>>>>>> 10423304f3be73d40d18218d520be1da0aa69fe6
       objectReference: {fileID: 0}
     - target: {fileID: 4994408696839920, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.z
@@ -531,11 +515,7 @@ PrefabInstance:
     - target: {fileID: 114499570192960652, guid: 7c9186233c6a3498794fb7fa8fdd4798,
         type: 3}
       propertyPath: areaJointPoint
-<<<<<<< HEAD
       value: SSDRoom
-=======
-      value: GraphicsCardDoor
->>>>>>> 10423304f3be73d40d18218d520be1da0aa69fe6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -618,8 +598,4 @@ SceneRoots:
   - {fileID: 84871534}
   - {fileID: 8716205339148715205}
   - {fileID: 931474812}
-<<<<<<< HEAD
   - {fileID: 1615556131}
-=======
-  - {fileID: 1362436422}
->>>>>>> 10423304f3be73d40d18218d520be1da0aa69fe6
