@@ -22042,6 +22042,11 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 1.18
       objectReference: {fileID: 0}
+    - target: {fileID: 1477987381115978927, guid: 12931023736e8cc478737d42c8f8574e,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 3451894424455342041, guid: 12931023736e8cc478737d42c8f8574e,
         type: 3}
       propertyPath: m_Size.y

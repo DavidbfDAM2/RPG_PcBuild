@@ -37,7 +37,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     enum RoomStage
     {
         pickupOrder,
-        searchGeometry,
+        recollectData,
         playGeometry,
         playTexturesColors,
         playLightingShadows,
@@ -49,9 +49,12 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     private RoomStage currentStage = RoomStage.pickupOrder;
 
     // bools per controlar les escenes obertes/tancades i per conservar els resultats
-    bool geometryGameOpen = false;
-    bool geometryGameClosing = false;
-    bool geometryCompletedOnExit = false;
+    bool GameOpen = false;
+    bool GameClosing = false;
+    bool geometryCompleted = false;
+    bool texturesCompleted = false;
+    bool lightingShadowsCompleted = false;
+
 
     // la llum guia al jugador fins a la zona de recollida de l'encarreg de la CPU mentre arriba el paquet
     // la recollida s'habilita quan l'animacio avisa que ha arribat
@@ -63,7 +66,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
     private void Update()
     {
-        if (geometryGameOpen && Input.GetKeyDown(KeyCode.Escape))
+        if (GameOpen && Input.GetKeyDown(KeyCode.Escape))
         {
             CancelGeometryGame();
         }
@@ -88,7 +91,8 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         if (currentStage == RoomStage.pickupOrder)
         {
             SetZoneState(cpuStation, false);
-            currentStage = RoomStage.searchGeometry;
+
+            currentStage = RoomStage.recollectData;
             SetZoneState(vramStation, true);
 
             Debug.Log("S'ha activat la següent zona");
@@ -98,7 +102,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     public void OnVramInteracted()
 
     {
-        if (currentStage == RoomStage.searchGeometry)
+        if (currentStage == RoomStage.recollectData)
         {
             SetZoneState(vramStation, false);
             currentStage = RoomStage.playGeometry;
@@ -113,13 +117,13 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     // quan els metodes '...Interacted()' obrin els minijocs reals, s'ha de treure aquesta accio a l'inspector
     public void OnGeometryInteracted()
     {
-        if (currentStage != RoomStage.playGeometry || geometryGameOpen)
+        if (currentStage != RoomStage.playGeometry || GameOpen)
         {
             return;
         }
         else
         {
-            geometryGameOpen = true;
+            GameOpen = true;
             geometryStation.interactionZone.SetActiveZone(false);
 
             // el mode additiu manté la sala GPU carregada i conserva el progrés
@@ -145,22 +149,22 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         Scene geometryGame = SceneManager.GetSceneByName("GeometryGame");
 
         // comprova si l'escena està carregada o ja s'està tancant
-        if (!geometryGame.isLoaded || geometryGameClosing)
+        if (!geometryGame.isLoaded || GameClosing)
         {
             return;
         }
         // Guarda el resultat del puzle actiu abans de descarregar l'escena
         else
         {
-            geometryGameClosing = true;
+            GameClosing = true;
 
             GeometryGameController activePuzzle = FindFirstObjectByType<GeometryGameController>();
             
-            geometryCompletedOnExit = false;
+            geometryCompleted = false;
 
             if (activePuzzle != null)
             {
-                geometryCompletedOnExit = activePuzzle.IsCompleted;
+                geometryCompleted = activePuzzle.IsCompleted;
                 //Debug.Log(geometryCompletedOnExit); -> Per comprovar si retorna True/False
             }
 
@@ -173,10 +177,10 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     // reactiva la taula de geometria per reintenetar el minijoc sense avançar de fase
     public void OnGeometryUnloaded(AsyncOperation op)
     {
-        geometryGameOpen = false;
-        geometryGameClosing = false;
+        GameOpen = false;
+        GameClosing = false;
 
-        if (geometryCompletedOnExit)
+        if (geometryCompleted)
         {
             OnGeometryCompleted();
         }

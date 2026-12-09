@@ -1088,12 +1088,12 @@ RectTransform:
   - {fileID: 679953666}
   - {fileID: 722103515}
   - {fileID: 600027882}
+  - {fileID: 1283137872}
+  - {fileID: 1165981420}
   - {fileID: 1450559605}
   - {fileID: 1881082838}
   - {fileID: 916950074}
   - {fileID: 147942399}
-  - {fileID: 1283137872}
-  - {fileID: 1165981420}
   - {fileID: 88552444}
   m_Father: {fileID: 1447480346}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2758,6 +2758,7 @@ GameObject:
   - component: {fileID: 1165981420}
   - component: {fileID: 1165981419}
   - component: {fileID: 1165981418}
+  - component: {fileID: 1165981421}
   m_Layer: 5
   m_Name: PlacedRearWheel
   m_TagString: Untagged
@@ -2822,6 +2823,19 @@ RectTransform:
   m_AnchoredPosition: {x: 161, y: -78}
   m_SizeDelta: {x: 110, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!210 &1165981421
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165981417}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &1248682405
 GameObject:
   m_ObjectHideFlags: 0
@@ -2908,6 +2922,7 @@ GameObject:
   - component: {fileID: 1283137872}
   - component: {fileID: 1283137871}
   - component: {fileID: 1283137870}
+  - component: {fileID: 1283137873}
   m_Layer: 5
   m_Name: PlacedFrontWheel
   m_TagString: Untagged
@@ -2972,6 +2987,19 @@ RectTransform:
   m_AnchoredPosition: {x: 346, y: -78}
   m_SizeDelta: {x: 110, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!210 &1283137873
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1283137869}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &1317508131
 GameObject:
   m_ObjectHideFlags: 0
@@ -3354,6 +3382,7 @@ GameObject:
   - component: {fileID: 1450559605}
   - component: {fileID: 1450559604}
   - component: {fileID: 1450559603}
+  - component: {fileID: 1450559606}
   m_Layer: 5
   m_Name: PlacedBike
   m_TagString: Untagged
@@ -3418,6 +3447,19 @@ RectTransform:
   m_AnchoredPosition: {x: 253.5, y: -18}
   m_SizeDelta: {x: 205, y: 170}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!210 &1450559606
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1450559602}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &1513778045
 GameObject:
   m_ObjectHideFlags: 0
