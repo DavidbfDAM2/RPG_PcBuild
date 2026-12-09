@@ -506,6 +506,11 @@ PrefabInstance:
       propertyPath: areaToLoad
       value: RAM
       objectReference: {fileID: 0}
+    - target: {fileID: 114499570192960652, guid: 7c9186233c6a3498794fb7fa8fdd4798,
+        type: 3}
+      propertyPath: areaJointPoint
+      value: RAMDOOR
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
