@@ -11,6 +11,8 @@ public class GeometryFigureSelector : MonoBehaviour
     [SerializeField]
     private InteractionPrompt prompt;
 
+    public GeometryFigure SelectedFigure { get { return (GeometryFigure)indexFigures; } }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,6 +20,7 @@ public class GeometryFigureSelector : MonoBehaviour
         indexFigures = Random.Range(0, figures.Length);
         // Activem el puzzle
         figures[indexFigures].SetActive(true);
+        Debug.Log(SelectedFigure);
 
         prompt.Show("Clica una peça de l'esquerre.\nDesprés clica on encaixa a la figura.\nPrem ESC si vols sortir.");
     }

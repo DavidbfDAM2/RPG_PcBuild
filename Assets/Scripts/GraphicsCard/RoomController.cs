@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 
-
 public class RoomController : MonoBehaviour// controla el recorregut de l'escena (habilita i deshabilita les zones on ha d'anar el jugador) 
 {
     [System.Serializable]
@@ -47,6 +46,8 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     };
 
     private RoomStage currentStage = RoomStage.pickupOrder;
+
+    GeometryFigure? completedFigure;
 
     // bools per controlar les escenes obertes/tancades i per conservar els resultats
     bool GameOpen = false;
@@ -174,7 +175,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
             operation.completed += OnGeometryUnloaded;
         }
     }
-    // reactiva la taula de geometria per reintenetar el minijoc sense avançar de fase
+    // si has completat el minijoc, avança a textures, si no, reactiva geometria
     public void OnGeometryUnloaded(AsyncOperation op)
     {
         GameOpen = false;
