@@ -1,6 +1,8 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour {
 
@@ -11,8 +13,16 @@ public class PlayerController : MonoBehaviour {
 
     private Rigidbody2D playerRB;
 
+    bool activarpickups = false;
+
     // Use this for initialization
     void Start () {
+
+        if (SceneManager.GetActiveScene().name == "RAM")
+        {
+            activarpickups = true;
+        }
+
 
         //assignem el rigidbody
         playerRB = this.GetComponent<Rigidbody2D>();
@@ -23,9 +33,22 @@ public class PlayerController : MonoBehaviour {
         if ( playerAnimator == null )
             playerAnimator = this.GetComponent<Animator>();
     }
-	
-	// Update is called once per frame
-	void Update () {
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (activarpickups)
+        {
+            if (other.CompareTag("RAM_Pickup"))
+            {
+
+                Destroy(other.gameObject);
+
+            }
+        }
+        
+    }
+    // Update is called once per frame
+    void Update () {
         //podem la velocitat del rigidbody a on indica l'input
         playerRB.linearVelocity = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxis("Vertical")) * moveSpeed;
 
@@ -48,6 +71,9 @@ public class PlayerController : MonoBehaviour {
             Mathf.Clamp(transform.position.x, GameManager.instance.bottomLeftLimit.x, GameManager.instance.topRightLimit.x),
             Mathf.Clamp(transform.position.y, GameManager.instance.bottomLeftLimit.y, GameManager.instance.topRightLimit.y),
             transform.position.z);
+
+       
+
     }
 
 
