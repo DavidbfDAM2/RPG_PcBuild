@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cf19f40e606de884db14020cb1b155ca
+guid: 964a4dfd99a44a242a0b5dd9cab21010
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9064499554905528576
-    second: bit_retrat_0
+      213: 2157081640407685500
+    second: quadre_dialeg_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: bit_retrat_0
+      name: quadre_dialeg_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 56
-        height: 56
+        width: 48
+        height: 48
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 00994d4c1529bcd70800000000000000
-      internalID: 9064499554905528576
+      spriteID: c795400c25e7fed10800000000000000
+      internalID: 2157081640407685500
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bit_retrat_0: 9064499554905528576
+      quadre_dialeg_0: 2157081640407685500
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

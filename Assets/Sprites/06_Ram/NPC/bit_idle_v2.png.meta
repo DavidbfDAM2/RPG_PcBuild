@@ -1,10 +1,25 @@
 fileFormatVersion: 2
-guid: 45f01934c116a0944b54c66058d691a1
+guid: cbd7be881c2d4a94a98197b6b6db5563
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5319351752147330415
-    second: bit_idle_0
+      213: -7428749018844333581
+    second: bit_idle_v2_0
+  - first:
+      213: -452995669836368717
+    second: bit_idle_v2_1
+  - first:
+      213: -380273336506962097
+    second: bit_idle_v2_2
+  - first:
+      213: 5936742811198285429
+    second: bit_idle_v2_3
+  - first:
+      213: -6969799074744284787
+    second: bit_idle_v2_4
+  - first:
+      213: 4743737888600312658
+    second: bit_idle_v2_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,89 +141,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: bit_idle_0
+      name: bit_idle_v2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 16
-        height: 16
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 19a18e9b3cddd26b0800000000000000
-      internalID: -5319351752147330415
+      spriteID: 3f970466028c7e890800000000000000
+      internalID: -7428749018844333581
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bit_idle_1
-      rect:
-        serializedVersion: 2
-        x: 16
-        y: 0
-        width: 16
-        height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: ce02653822d5a774f83c6e8737069d68
-      internalID: 1364526790
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: bit_idle_2
+      name: bit_idle_v2_1
       rect:
         serializedVersion: 2
         x: 32
         y: 0
-        width: 16
-        height: 16
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 0f8c79038af083f489b72edcf63e7b5a
-      internalID: -1161390641
+      spriteID: 3b4fc9e96d2a6b9f0800000000000000
+      internalID: -452995669836368717
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: bit_idle_3
+      name: bit_idle_v2_2
       rect:
         serializedVersion: 2
-        x: 48
+        x: 64
         y: 0
-        width: 16
-        height: 16
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 68a51793d64418941a2f9a2f6d7b5bc8
-      internalID: -1947552008
+      spriteID: f4f23fb4a6ff8baf0800000000000000
+      internalID: -380273336506962097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bit_idle_v2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576e350f12c836250800000000000000
+      internalID: 5936742811198285429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bit_idle_v2_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89450a4bac464f90800000000000000
+      internalID: -6969799074744284787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bit_idle_v2_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b459de97425d140800000000000000
+      internalID: 4743737888600312658
       vertices: []
       indices: 
       edges: []
@@ -217,7 +276,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: f7ee034a2860bc048b86de3396b6f79f
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -225,14 +284,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      bit_idle_0: -5319351752147330415
-      bit_idle_1: 1364526790
-      bit_idle_2: -1161390641
-      bit_idle_3: -1947552008
+      bit_idle_v2_0: -7428749018844333581
+      bit_idle_v2_1: -452995669836368717
+      bit_idle_v2_2: -380273336506962097
+      bit_idle_v2_3: 5936742811198285429
+      bit_idle_v2_4: -6969799074744284787
+      bit_idle_v2_5: 4743737888600312658
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
