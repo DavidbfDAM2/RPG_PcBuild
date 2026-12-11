@@ -260,6 +260,12 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 111673729}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &132945353 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1281471243060606, guid: 47d27d09e80314b5faddc932002f4306,
+    type: 3}
+  m_PrefabInstance: {fileID: 111673729}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &161844879
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1306,7 +1312,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 28e7f38fa43c70c459da2f87ba992c39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  player: {fileID: 0}
+  player: {fileID: 132945353}
   areaJointPoint: 
   bottomLeftLimit: {x: 0, y: 0, z: 0}
   topRightLimit: {x: 0, y: 0, z: 0}
