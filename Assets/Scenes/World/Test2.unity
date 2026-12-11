@@ -427,6 +427,54 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
+--- !u!1 &1420052947
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1420052949}
+  - component: {fileID: 1420052948}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1420052948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1420052947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28e7f38fa43c70c459da2f87ba992c39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  player: {fileID: 1281471243060606, guid: 47d27d09e80314b5faddc932002f4306, type: 3}
+  areaJointPoint: 
+  bottomLeftLimit: {x: 0, y: 0, z: 0}
+  topRightLimit: {x: 0, y: 0, z: 0}
+--- !u!4 &1420052949
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1420052947}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.87097, y: 10.57263, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1615556131
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -441,11 +489,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4639006911333638, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.26
+      value: -0.09
       objectReference: {fileID: 0}
     - target: {fileID: 4639006911333638, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.88
+      value: -0.95
       objectReference: {fileID: 0}
     - target: {fileID: 4994408696839920, guid: 7c9186233c6a3498794fb7fa8fdd4798, type: 3}
       propertyPath: m_LocalPosition.x
@@ -599,3 +647,4 @@ SceneRoots:
   - {fileID: 8716205339148715205}
   - {fileID: 931474812}
   - {fileID: 1615556131}
+  - {fileID: 1420052949}
