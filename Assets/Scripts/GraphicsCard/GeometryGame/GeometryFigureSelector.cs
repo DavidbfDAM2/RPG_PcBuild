@@ -20,7 +20,7 @@ public class GeometryFigureSelector : MonoBehaviour
         indexFigures = Random.Range(0, figures.Length);
         // Activem el puzzle
         figures[indexFigures].SetActive(true);
-        Debug.Log(SelectedFigure);
+        //Debug.Log(SelectedFigure);
 
         prompt.Show("Clica una peça de l'esquerre.\nDesprés clica on encaixa a la figura.\nPrem ESC si vols sortir.");
     }
@@ -31,7 +31,7 @@ public class GeometryFigureSelector : MonoBehaviour
 
         if(activeRoom != null)
         {
-            activeRoom.CancelGeometryGame();
+            activeRoom.CancelGame();
         }
     }
 }

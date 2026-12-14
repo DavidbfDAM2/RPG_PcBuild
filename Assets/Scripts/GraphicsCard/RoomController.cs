@@ -69,7 +69,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (GameOpen && Input.GetKeyDown(KeyCode.Escape))
         {
-            CancelGeometryGame();
+            CancelGame();
         }
     }
 
@@ -143,8 +143,21 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
             Debug.Log("Minijoc de geometria completat");
         }
     }
+
+    public void CancelGame()
+    {
+        if (currentStage == RoomStage.playGeometry)
+        {
+            CloseGeometryGame();
+        }
+        else if (currentStage == RoomStage.playTexturesColors)
+        {
+            CloseTexturesGame();
+        }
+    }
+
     // Inicia el retorn a la sala GPU
-    public void CancelGeometryGame()
+    private void CloseGeometryGame()
     {
         // guarda l'escena
         Scene geometryGame = SceneManager.GetSceneByName("GeometryGame");
@@ -160,12 +173,23 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
             GameClosing = true;
 
             GeometryGameController activePuzzle = FindFirstObjectByType<GeometryGameController>();
-            
+
             geometryCompleted = false;
 
             if (activePuzzle != null)
             {
                 geometryCompleted = activePuzzle.IsCompleted;
+
+                if(geometryCompleted)
+                {
+                    GeometryFigureSelector selectedFigure = FindFirstObjectByType<GeometryFigureSelector>();
+
+                    if(selectedFigure != null)
+                    {
+                        completedFigure = selectedFigure.SelectedFigure;
+                        Debug.Log(completedFigure);
+                    }
+                }
                 //Debug.Log(geometryCompletedOnExit); -> Per comprovar si retorna True/False
             }
 
@@ -193,9 +217,17 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
     public void OnTexturesColorsInteracted()
     {
-        if (currentStage == RoomStage.playTexturesColors)
+        if (currentStage != RoomStage.playTexturesColors || GameOpen)
         {
-            Debug.Log("Inici del minijoc de la zona de textures i colors");
+            return;
+        }
+        else
+        {
+            GameOpen = true;
+            texturesColorsStation.interactionZone.SetActiveZone(false);
+
+            // el mode additiu manté la sala GPU carregada i conserva el progrés
+            SceneManager.LoadSceneAsync("TexturesGame", LoadSceneMode.Additive);
         }
     }
 
@@ -208,6 +240,52 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
             SetZoneState(lightingShadowsStation, true);
 
             Debug.Log("Minijoc de textures i colors completat");
+        }
+    }
+
+    private void CloseTexturesGame()
+    {
+        // guarda l'escena
+        Scene texturesGame = SceneManager.GetSceneByName("TexturesGame");
+
+        // comprova si l'escena està carregada o ja s'està tancant
+        if (!texturesGame.isLoaded || GameClosing)
+        {
+            return;
+        }
+        // Guarda el resultat del puzle actiu abans de descarregar l'escena
+        else
+        {
+            GameClosing = true;
+
+            TextureProgress activePuzzle = FindFirstObjectByType<TextureProgress>();
+
+            texturesCompleted = false;
+
+            if (activePuzzle != null)
+            {
+                texturesCompleted = activePuzzle.IsCompleted;
+                //Debug.Log(geometryCompletedOnExit); -> Per comprovar si retorna True/False
+            }
+
+            // Inicia la descàrrega de l'escena
+            AsyncOperation operation = SceneManager.UnloadSceneAsync(texturesGame);
+            // quan acaba la descàrrega avança a textures si s'ha completat, si no, reactiva geometria
+            operation.completed += OnTexturesColorsUnloaded;
+        }
+    }
+    public void OnTexturesColorsUnloaded(AsyncOperation op)
+    {
+        GameOpen = false;
+        GameClosing = false;
+
+        if (texturesCompleted)
+        {
+            OnTexturesColorsCompleted();
+        }
+        else
+        {
+            texturesColorsStation.interactionZone.SetActiveZone(true);
         }
     }
 
