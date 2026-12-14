@@ -32,7 +32,9 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     [SerializeField]
     private GameObject outputPackage;
 
-    private const string ACTIVEZONEPARAMETER = "ZonaActiva";
+    private const string ACTIVE_ZONE_INDICATOR = "ZonaActiva";
+    private const string COMPLETED_ZONE_INDICATOR = "ZonaCompletada";
+
     enum RoomStage
     {
         pickupOrder,
@@ -53,7 +55,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     bool GameOpen = false;
     bool GameClosing = false;
     bool geometryCompleted = false;
-    bool texturesCompleted = false;
+    bool texturesCompleted = false; 
     bool lightingShadowsCompleted = false;
 
 
@@ -61,8 +63,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     // la recollida s'habilita quan l'animacio avisa que ha arribat
     void Start()
     {
-        cpuStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, true);
-        vramStation.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, false);
+        cpuStation.zoneIndicator.SetBool(ACTIVE_ZONE_INDICATOR, true);
     }
 
     private void Update()
@@ -77,8 +78,15 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     private void SetZoneState(ZoneReferences station, bool isActive)
     {
         station.interactionZone.SetActiveZone(isActive);
-        station.zoneIndicator.SetBool(ACTIVEZONEPARAMETER, isActive);
+        station.zoneIndicator.SetBool(ACTIVE_ZONE_INDICATOR, isActive);        
     }
+
+    private void SetCompletedZone(ZoneReferences station)
+    {
+        SetZoneState(station, false);
+        station.zoneIndicator.SetBool(COMPLETED_ZONE_INDICATOR, true);
+    }
+
     public void OnOrderArrived()
     {
         if (currentStage == RoomStage.pickupOrder)
@@ -91,11 +99,11 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.pickupOrder)
         {
-            SetZoneState(cpuStation, false);
+            SetCompletedZone(cpuStation);
 
             currentStage = RoomStage.recollectData;
             SetZoneState(vramStation, true);
-
+            
             Debug.Log("S'ha activat la següent zona");
         }
     }
@@ -105,11 +113,11 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.recollectData)
         {
-            SetZoneState(vramStation, false);
+            SetCompletedZone(vramStation);
             currentStage = RoomStage.playGeometry;
             SetZoneState(geometryStation, true);
 
-            Debug.Log("Taula de geometria activada");
+            //Debug.Log("Taula de geometria activada");
         }
     }
 
@@ -136,7 +144,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.playGeometry)
         {
-            SetZoneState(geometryStation, false);
+            SetCompletedZone(geometryStation);
             currentStage = RoomStage.playTexturesColors;
             SetZoneState(texturesColorsStation, true);
 
@@ -235,7 +243,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.playTexturesColors)
         {
-            SetZoneState(texturesColorsStation, false);
+            SetCompletedZone(texturesColorsStation);
             currentStage = RoomStage.playLightingShadows;
             SetZoneState(lightingShadowsStation, true);
 
@@ -301,7 +309,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.playLightingShadows)
         {
-            SetZoneState(lightingShadowsStation, false);
+            SetCompletedZone(lightingShadowsStation);
             currentStage = RoomStage.sendOrder;
             SetZoneState(screenStation, true);
 
@@ -314,7 +322,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
     {
         if (currentStage == RoomStage.sendOrder)
         {
-            SetZoneState(screenStation, false);
+            SetCompletedZone(screenStation);
             currentStage = RoomStage.sendingOrder;
             outputPackage.SetActive(true);
 
