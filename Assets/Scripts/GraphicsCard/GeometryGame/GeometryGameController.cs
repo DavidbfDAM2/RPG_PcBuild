@@ -25,6 +25,11 @@ public class GeometryGameController : MonoBehaviour
     // propietat per comprovar si l'usuari ha finalitzat el minijoc
     public bool IsCompleted { get { return placedPieceCount == inboxPieces.Length; } }
 
+    private void Start()
+    {
+        prompt.Show("Clica una peça de l'esquerre.\nDesprés clica on encaixa a la figura.\nPrem ESC si vols sortir.");
+    }
+
     public void SelectPiece(int pieceID)
     {
         // Assigna la ID de la peça seleccionada

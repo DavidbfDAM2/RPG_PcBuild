@@ -18,7 +18,7 @@ public class TextureProgress : MonoBehaviour
 
     private void Start()
     {
-        prompt.Show($"Has de pintar la figura fent clics\nHas pintat {paintedFragments} de {totalFragments}");
+        prompt.Show($"Clica els fragments grisos per pintar-los\nHas pintat {paintedFragments} de {totalFragments}");
     }
 
     public void RegisterPaintedFragments()
@@ -32,16 +32,7 @@ public class TextureProgress : MonoBehaviour
         }
         else
         {
-            prompt.Show($"Has de pintar la figura fent clics\nHas pintat {paintedFragments} de {totalFragments}");
-        }
-    }
-    public void ReturnToGpu()
-    {
-        RoomController activeRoom = FindFirstObjectByType<RoomController>();
-
-        if (activeRoom != null)
-        {
-            activeRoom.CancelGame();
+            prompt.Show($"Clica els fragments grisos per pintar-los\nHas pintat {paintedFragments} de {totalFragments}");
         }
     }
 }

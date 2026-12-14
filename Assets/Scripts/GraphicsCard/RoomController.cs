@@ -49,7 +49,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
     private RoomStage currentStage = RoomStage.pickupOrder;
 
-    GeometryFigure? completedFigure;
+    public GeometryFigure? completedFigure;
 
     // bools per controlar les escenes obertes/tancades i per conservar els resultats
     bool GameOpen = false;
@@ -278,7 +278,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
             // Inicia la descàrrega de l'escena
             AsyncOperation operation = SceneManager.UnloadSceneAsync(texturesGame);
-            // quan acaba la descàrrega avança a textures si s'ha completat, si no, reactiva geometria
+            // quan acaba la descàrrega avança a la següent taula, si no, reactiva l'última
             operation.completed += OnTexturesColorsUnloaded;
         }
     }
