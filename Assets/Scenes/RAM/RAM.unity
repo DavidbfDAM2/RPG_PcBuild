@@ -1450,7 +1450,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8453947062089402447, guid: 25cce7c797de4a1408d8a27ddf6a4d2b,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1837765113}
   m_SourcePrefab: {fileID: 100100000, guid: 25cce7c797de4a1408d8a27ddf6a4d2b, type: 3}
 --- !u!1 &988164778
 GameObject:
@@ -2417,6 +2421,18 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 920970937}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1837765113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837765109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ca86c3adbf94f4faaa140a5dfa0e8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPickup
 --- !u!1 &1869847342
 GameObject:
   m_ObjectHideFlags: 0
