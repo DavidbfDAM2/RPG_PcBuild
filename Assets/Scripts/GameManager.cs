@@ -1,28 +1,24 @@
 using UnityEngine;
-using UnityEngine.Audio;
 
+// Guarda l'estat global de la partida: jugador, límits, àrea anterior i resultat de la PSU.
 public class GameManager : MonoBehaviour
 {
-
     public static GameManager instance;
 
-    // Estat del minijoc de la font d'alimentacio (PSU)
+    // Resultat del minijoc PSU (el consulta l'escena final de muntatge).
     public bool hasPSU = false;
-    public int psuWatts = 0;
-    public PSUGrade psuTier = PSUGrade.None;
+    public PSUGrade psuTier = PSUGrade.Cap;
 
     [SerializeField]
     GameObject player;
 
-    //el punt d'unió entre dues àrees. És com un teletransportador, un punt que 
-    // existeix a les dues àrees i que farem servir per canviar d'una a una altra.
+    // Punt d'unió entre àrees per teletransportar el jugador.
     public string areaJointPoint;
 
-    //per controlar la darrera escena quan transitem cap un Screen, la que deixem enrera
-    private string lastArea;
-    private Vector3 lastPositionPlayer;
+    private string ultimaArea;
+    private Vector3 ultimaPosicioJugador;
 
-    //Per controlar els límits per on ens podem moure
+    // Límits de moviment del jugador dins l'escena.
     public Vector3 bottomLeftLimit;
     public Vector3 topRightLimit;
 
@@ -39,54 +35,46 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-    // Guarda la darrera posició del jugador a l'escena
+    // Guarda l'àrea que deixem enrere i la posició del jugador.
     public void SetLastArea(string area)
     {
-        lastArea = area;
-        lastPositionPlayer = this.transform.position;
-        Debug.Log("PlayerController:: Guardem la darrera Area on hem estat: " + lastArea);
+        ultimaArea = area;
+
+        GameObject jugador = GameObject.FindGameObjectWithTag("Player");
+        if (jugador != null)
+        {
+            ultimaPosicioJugador = jugador.transform.position;
+        }
+
+        Debug.Log("GameManager: guardem l'àrea anterior: " + ultimaArea);
     }
 
-    //Recupera la darrera àrea emmagatzemada on ha estat el Player
     public string GetLastArea()
     {
-        return lastArea;
+        return ultimaArea;
     }
 
-    //Recupera la darrera posició emmagatzemada
     public Vector3 GetLastPosition()
     {
-        return lastPositionPlayer;
+        return ultimaPosicioJugador;
     }
-    //Guarda els bounds per on ens podem moure, amb un petit ajust per no tallar
-    // el personatge a les vores.
+
+    // Guarda els límits amb un petit marge per no tallar el personatge a les vores.
     public void SetPlayerBounds(Vector3 bottomLeft, Vector3 topRight)
     {
-        this.bottomLeftLimit = bottomLeft + new Vector3(.5f, 1f, 0f);
-        this.topRightLimit = topRight + new Vector3(-.5f, -1f, 0f);
+        bottomLeftLimit = bottomLeft + new Vector3(.5f, 1f, 0f);
+        topRightLimit = topRight + new Vector3(-.5f, -1f, 0f);
     }
 
     public GameObject CreatePlayer()
     {
-        return Instantiate(player, lastPositionPlayer,Quaternion.identity);
+        return Instantiate(player, ultimaPosicioJugador, Quaternion.identity);
     }
 
-    // Desa el resultat del minijoc PSU perque l'escena final de muntatge el pugui mostrar.
-    public void SetPsuResult(PSUGrade tier, int watts)
+    // Desa el resultat de la PSU perquè l'escena final el pugui mostrar.
+    public void SetPsuResult(PSUGrade tier)
     {
         hasPSU = true;
         psuTier = tier;
-        psuWatts = watts;
     }
 }

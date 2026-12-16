@@ -15,7 +15,7 @@ public class InteractionZone : MonoBehaviour
     [SerializeField]
     private string actionMessage;
     private bool playerInZone = false;
-    
+
 
     // Update is called once per frame
     void Update()

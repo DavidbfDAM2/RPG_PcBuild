@@ -14,16 +14,16 @@ public class CableSocket
     [System.NonSerialized]
     public bool occupied;
 
-    public void SetHighlight(bool value)
+    public void EstablirRessaltat(bool valor)
     {
         if (highlight != null)
         {
-            highlight.enabled = value;
+            highlight.enabled = valor;
         }
     }
 }
 
-// Permet arrossegar un connector de la PSU fins al seu socket.
+// Permet arrossegar un connector de la PSU fins al seu endoll.
 public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     public string cableId;
@@ -37,40 +37,40 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
     public Color connectedColor = new Color(0.18f, 0.85f, 0.45f, 1f);
     public Color hoverColor = new Color(0.35f, 0.55f, 0.85f, 1f);
 
-    private RectTransform rect;
-    private CanvasGroup canvasGroup;
-    private Transform homeParent;
-    private Vector2 homeAnchoredPosition;
-    private Vector2 homeSize;
-    private int homeSiblingIndex;
-    private bool connected;
-    private bool interactable = true;
-    private CableSocket occupiedSocket;
-    private bool initialized;
+    private RectTransform rectTransform;
+    private CanvasGroup grupCanvas;
+    private Transform pareOriginal;
+    private Vector2 posicioOriginal;
+    private Vector2 midaOriginal;
+    private int indexOriginal;
+    private bool connectat;
+    private bool interactuable = true;
+    private CableSocket endollOcupat;
+    private bool inicialitzat;
 
     private void Awake()
     {
-        EnsureInitialized();
+        AssegurarInicialitzacio();
     }
 
     private void OnDisable()
     {
-        ClearHighlights();
+        NetejarRessaltats();
     }
 
-    private void EnsureInitialized()
+    private void AssegurarInicialitzacio()
     {
-        if (rect == null)
+        if (rectTransform == null)
         {
-            rect = GetComponent<RectTransform>();
+            rectTransform = GetComponent<RectTransform>();
         }
 
-        if (canvasGroup == null)
+        if (grupCanvas == null)
         {
-            canvasGroup = GetComponent<CanvasGroup>();
-            if (canvasGroup == null)
+            grupCanvas = GetComponent<CanvasGroup>();
+            if (grupCanvas == null)
             {
-                canvasGroup = gameObject.AddComponent<CanvasGroup>();
+                grupCanvas = gameObject.AddComponent<CanvasGroup>();
             }
         }
 
@@ -89,13 +89,13 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
             manager = PSUMiniGameManager.Instance;
         }
 
-        if (!initialized && transform.parent != null)
+        if (!inicialitzat && transform.parent != null)
         {
-            homeParent = transform.parent;
-            homeAnchoredPosition = rect.anchoredPosition;
-            homeSize = rect.sizeDelta;
-            homeSiblingIndex = transform.GetSiblingIndex();
-            initialized = true;
+            pareOriginal = transform.parent;
+            posicioOriginal = rectTransform.anchoredPosition;
+            midaOriginal = rectTransform.sizeDelta;
+            indexOriginal = transform.GetSiblingIndex();
+            inicialitzat = true;
         }
 
         if (label != null && string.IsNullOrEmpty(label.text))
@@ -103,7 +103,7 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
             label.text = cableLabel;
         }
 
-        if (body != null && !connected)
+        if (body != null && !connectat)
         {
             body.color = normalColor;
         }
@@ -111,131 +111,115 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        EnsureInitialized();
+        AssegurarInicialitzacio();
 
-        if (!interactable || connected)
+        if (interactuable && !connectat)
         {
-            return;
-        }
-
-        if (manager != null)
-        {
-            manager.StartTimer();
-
-            if (manager.cableDragLayer != null)
+            if (manager != null)
             {
-                transform.SetParent(manager.cableDragLayer, true);
+                manager.IniciarTemporitzador();
+
+                if (manager.cableDragLayer != null)
+                {
+                    transform.SetParent(manager.cableDragLayer, true);
+                }
             }
-        }
 
-        rect.localScale = Vector3.one * 1.06f;
-        canvasGroup.blocksRaycasts = false;
+            rectTransform.localScale = Vector3.one * 1.06f;
+            grupCanvas.blocksRaycasts = false;
 
-        if (body != null)
-        {
-            body.color = hoverColor;
-            body.raycastTarget = false;
+            if (body != null)
+            {
+                body.color = hoverColor;
+                body.raycastTarget = false;
+            }
         }
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        if (!interactable || connected)
+        if (interactuable && !connectat && manager != null && manager.cableDragLayer != null)
         {
-            return;
+            Vector2 posicioLocal;
+
+            if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                manager.cableDragLayer, eventData.position, ObtenirCamera(), out posicioLocal))
+            {
+                rectTransform.anchoredPosition = posicioLocal;
+            }
+
+            ActualitzarRessaltats(eventData.position);
         }
-
-        if (manager == null || manager.cableDragLayer == null)
-        {
-            return;
-        }
-
-        Vector2 localPosition;
-
-        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
-            manager.cableDragLayer, eventData.position, GetEventCamera(), out localPosition))
-        {
-            rect.anchoredPosition = localPosition;
-        }
-
-        UpdateHighlights(eventData.position);
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (!interactable || connected)
+        if (interactuable && !connectat)
         {
-            return;
-        }
+            NetejarRessaltats();
 
-        ClearHighlights();
+            CableSocket endoll = BuscarEndoll(eventData.position);
 
-        CableSocket hit = FindSocket(eventData.position);
-
-        if (hit == null)
-        {
-            StartCoroutine(ReturnHome());
-            return;
-        }
-
-        if (hit.id == cableId && !hit.occupied)
-        {
-            Connect(hit);
-        }
-        else
-        {
-            if (manager != null)
+            if (endoll == null)
             {
-                manager.NotifyCableMismatch(eventData.position);
+                StartCoroutine(TornarACasa());
             }
+            else if (endoll.id == cableId && !endoll.occupied)
+            {
+                Connectar(endoll);
+            }
+            else
+            {
+                if (manager != null)
+                {
+                    manager.NotificarEncaixIncorrecte(eventData.position);
+                }
 
-            StartCoroutine(ReturnHome());
+                StartCoroutine(TornarACasa());
+            }
         }
     }
 
-    private CableSocket FindSocket(Vector2 screenPosition)
+    private CableSocket BuscarEndoll(Vector2 posicioPantalla)
     {
-        if (manager == null || manager.sockets == null)
+        CableSocket trobat = null;
+
+        if (manager != null && manager.sockets != null)
         {
-            return null;
-        }
+            Camera camera = ObtenirCamera();
 
-        Camera eventCamera = GetEventCamera();
-
-        for (int i = 0; i < manager.sockets.Length; i++)
-        {
-            CableSocket socket = manager.sockets[i];
-
-            if (socket == null || socket.rect == null)
+            for (int i = 0; i < manager.sockets.Length; i++)
             {
-                continue;
-            }
+                CableSocket endoll = manager.sockets[i];
 
-            if (RectTransformUtility.RectangleContainsScreenPoint(socket.rect, screenPosition, eventCamera))
-            {
-                return socket;
+                if (endoll != null && endoll.rect != null &&
+                    RectTransformUtility.RectangleContainsScreenPoint(endoll.rect, posicioPantalla, camera))
+                {
+                    trobat = endoll;
+                    break;
+                }
             }
         }
 
-        return null;
+        return trobat;
     }
 
-    private void Connect(CableSocket socket)
+    private void Connectar(CableSocket endoll)
     {
-        connected = true;
-        occupiedSocket = socket;
-        socket.occupied = true;
-        socket.SetHighlight(false);
+        connectat = true;
+        endollOcupat = endoll;
+        endoll.occupied = true;
+        endoll.EstablirRessaltat(false);
 
-        if (socket.rect != null)
+        if (endoll.rect != null)
         {
-            transform.SetParent(socket.rect.parent, false);
-            rect.anchoredPosition = socket.rect.anchoredPosition;
+            transform.SetParent(endoll.rect.parent, false);
+            rectTransform.anchoredPosition = endoll.rect.anchoredPosition;
             transform.SetAsLastSibling();
         }
 
-        rect.localScale = Vector3.one;
-        rect.sizeDelta = new Vector2(180f, 52f);
+        rectTransform.localScale = Vector3.one;
+        rectTransform.sizeDelta = new Vector2(180f, 52f);
 
         if (body != null)
         {
@@ -249,20 +233,20 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
             label.color = Color.white;
         }
 
-        if (canvasGroup != null)
+        if (grupCanvas != null)
         {
-            canvasGroup.blocksRaycasts = false;
+            grupCanvas.blocksRaycasts = false;
         }
 
         if (manager != null)
         {
-            manager.NotifyCableConnected();
+            manager.NotificarCableConnectat();
         }
     }
 
-    private IEnumerator ReturnHome()
+    private IEnumerator TornarACasa()
     {
-        EnsureInitialized();
+        AssegurarInicialitzacio();
 
         if (body != null)
         {
@@ -270,69 +254,72 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
             body.raycastTarget = true;
         }
 
-        if (canvasGroup != null)
+        if (grupCanvas != null)
         {
-            canvasGroup.blocksRaycasts = true;
+            grupCanvas.blocksRaycasts = true;
         }
 
-        if (manager == null || manager.cableDragLayer == null || homeParent == null)
+        if (pareOriginal == null)
         {
-            if (homeParent != null)
+            rectTransform.localScale = Vector3.one;
+        }
+        else if (manager == null || manager.cableDragLayer == null)
+        {
+            transform.SetParent(pareOriginal, false);
+            rectTransform.anchoredPosition = posicioOriginal;
+            rectTransform.localScale = Vector3.one;
+        }
+        else
+        {
+            Vector3 posicioMonOriginal = pareOriginal.TransformPoint(
+                new Vector3(posicioOriginal.x, posicioOriginal.y, 0f));
+            Vector2 posicioPantallaOriginal = RectTransformUtility.WorldToScreenPoint(
+                ObtenirCamera(), posicioMonOriginal);
+            Vector2 posicioLocalOriginal;
+
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                manager.cableDragLayer, posicioPantallaOriginal, ObtenirCamera(), out posicioLocalOriginal);
+
+            Vector2 inici = rectTransform.anchoredPosition;
+            float t = 0f;
+
+            while (t < 0.18f)
             {
-                transform.SetParent(homeParent, false);
-                rect.anchoredPosition = homeAnchoredPosition;
+                t += Time.unscaledDeltaTime;
+                rectTransform.anchoredPosition = Vector2.Lerp(inici, posicioLocalOriginal, t / 0.18f);
+                yield return null;
             }
 
-            rect.localScale = Vector3.one;
-            yield break;
+            transform.SetParent(pareOriginal, false);
+            transform.SetSiblingIndex(indexOriginal);
+            rectTransform.anchoredPosition = posicioOriginal;
+            rectTransform.localScale = Vector3.one;
         }
-
-        Vector3 homeWorld = homeParent.TransformPoint(new Vector3(homeAnchoredPosition.x, homeAnchoredPosition.y, 0f));
-        Vector2 homeScreen = RectTransformUtility.WorldToScreenPoint(GetEventCamera(), homeWorld);
-        Vector2 homeLocal;
-
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(
-            manager.cableDragLayer, homeScreen, GetEventCamera(), out homeLocal);
-
-        Vector2 start = rect.anchoredPosition;
-        float t = 0f;
-
-        while (t < 0.18f)
-        {
-            t += Time.unscaledDeltaTime;
-            rect.anchoredPosition = Vector2.Lerp(start, homeLocal, t / 0.18f);
-            yield return null;
-        }
-
-        transform.SetParent(homeParent, false);
-        transform.SetSiblingIndex(homeSiblingIndex);
-        rect.anchoredPosition = homeAnchoredPosition;
-        rect.localScale = Vector3.one;
     }
 
-    public void ResetCable()
+    public void ReiniciarCable()
     {
-        EnsureInitialized();
+        AssegurarInicialitzacio();
 
-        if (occupiedSocket != null)
+        if (endollOcupat != null)
         {
-            occupiedSocket.occupied = false;
-            occupiedSocket.SetHighlight(false);
-            occupiedSocket = null;
+            endollOcupat.occupied = false;
+            endollOcupat.EstablirRessaltat(false);
+            endollOcupat = null;
         }
 
-        connected = false;
-        interactable = true;
+        connectat = false;
+        interactuable = true;
 
-        if (homeParent != null)
+        if (pareOriginal != null)
         {
-            transform.SetParent(homeParent, false);
-            transform.SetSiblingIndex(homeSiblingIndex);
-            rect.anchoredPosition = homeAnchoredPosition;
+            transform.SetParent(pareOriginal, false);
+            transform.SetSiblingIndex(indexOriginal);
+            rectTransform.anchoredPosition = posicioOriginal;
         }
 
-        rect.localScale = Vector3.one;
-        rect.sizeDelta = homeSize;
+        rectTransform.localScale = Vector3.one;
+        rectTransform.sizeDelta = midaOriginal;
 
         if (body != null)
         {
@@ -346,77 +333,74 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
             label.color = Color.white;
         }
 
-        if (canvasGroup != null)
+        if (grupCanvas != null)
         {
-            canvasGroup.blocksRaycasts = true;
+            grupCanvas.blocksRaycasts = true;
         }
 
-        ClearHighlights();
+        NetejarRessaltats();
     }
 
-    public void SetInteractable(bool value)
+    public void EstablirInteractuable(bool valor)
     {
-        EnsureInitialized();
-        interactable = value;
+        AssegurarInicialitzacio();
+        interactuable = valor;
 
         if (body != null)
         {
-            body.raycastTarget = value && !connected;
+            body.raycastTarget = valor && !connectat;
         }
 
-        if (canvasGroup != null)
+        if (grupCanvas != null)
         {
-            canvasGroup.blocksRaycasts = value && !connected;
-        }
-    }
-
-    private void UpdateHighlights(Vector2 screenPosition)
-    {
-        if (manager == null || manager.sockets == null)
-        {
-            return;
-        }
-
-        Camera eventCamera = GetEventCamera();
-
-        for (int i = 0; i < manager.sockets.Length; i++)
-        {
-            CableSocket socket = manager.sockets[i];
-
-            if (socket == null || socket.rect == null)
-            {
-                continue;
-            }
-
-            bool over = RectTransformUtility.RectangleContainsScreenPoint(socket.rect, screenPosition, eventCamera);
-            socket.SetHighlight(over);
+            grupCanvas.blocksRaycasts = valor && !connectat;
         }
     }
 
-    private void ClearHighlights()
+    private void ActualitzarRessaltats(Vector2 posicioPantalla)
     {
-        if (manager == null || manager.sockets == null)
+        if (manager != null && manager.sockets != null)
         {
-            return;
-        }
+            Camera camera = ObtenirCamera();
 
-        for (int i = 0; i < manager.sockets.Length; i++)
-        {
-            if (manager.sockets[i] != null)
+            for (int i = 0; i < manager.sockets.Length; i++)
             {
-                manager.sockets[i].SetHighlight(false);
+                CableSocket endoll = manager.sockets[i];
+
+                if (endoll != null && endoll.rect != null)
+                {
+                    bool aSobre = RectTransformUtility.RectangleContainsScreenPoint(
+                        endoll.rect, posicioPantalla, camera);
+                    endoll.EstablirRessaltat(aSobre);
+                }
             }
         }
     }
 
-    private Camera GetEventCamera()
+    private void NetejarRessaltats()
     {
+        if (manager != null && manager.sockets != null)
+        {
+            for (int i = 0; i < manager.sockets.Length; i++)
+            {
+                if (manager.sockets[i] != null)
+                {
+                    manager.sockets[i].EstablirRessaltat(false);
+                }
+            }
+        }
+    }
+
+    private Camera ObtenirCamera()
+    {
+        Camera camera = null;
+
         if (manager != null && manager.uiCanvas != null &&
             manager.uiCanvas.renderMode != RenderMode.ScreenSpaceOverlay)
         {
-            return manager.uiCanvas.worldCamera;
+            camera = manager.uiCanvas.worldCamera;
         }
 
-        return null;
+        return camera;
     }
 }

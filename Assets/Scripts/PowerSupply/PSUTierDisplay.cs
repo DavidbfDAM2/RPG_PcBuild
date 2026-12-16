@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-// Component per l'escena final de muntatge: mostra la PSU i la certificacio obtingudes.
+// Mostra el certificat de la PSU a l'escena final de muntatge.
 public class PSUTierDisplay : MonoBehaviour
 {
     public TMP_Text label;
@@ -14,36 +14,56 @@ public class PSUTierDisplay : MonoBehaviour
 
     private void Start()
     {
-        Refresh();
+        Actualitzar();
     }
 
-    public void Refresh()
+    public void Actualitzar()
     {
-        if (label == null)
+        if (label != null)
         {
-            return;
+            if (GameManager.instance == null || !GameManager.instance.hasPSU)
+            {
+                label.text = pendingText;
+                label.color = pendingColor;
+            }
+            else
+            {
+                PSUGrade nota = GameManager.instance.psuTier;
+                label.text = "PSU: " + NomNota(nota);
+
+                if (nota == PSUGrade.Or)
+                {
+                    label.color = goldColor;
+                }
+                else if (nota == PSUGrade.Plata)
+                {
+                    label.color = silverColor;
+                }
+                else
+                {
+                    label.color = bronzeColor;
+                }
+            }
+        }
+    }
+
+    private static string NomNota(PSUGrade nota)
+    {
+        string nom = "pendent";
+
+        if (nota == PSUGrade.Or)
+        {
+            nom = "Or";
+        }
+        else if (nota == PSUGrade.Plata)
+        {
+            nom = "Plata";
+        }
+        else if (nota == PSUGrade.Bronze)
+        {
+            nom = "Bronze";
         }
 
-        if (GameManager.instance == null || !GameManager.instance.hasPSU)
-        {
-            label.text = pendingText;
-            label.color = pendingColor;
-            return;
-        }
-
-        label.text = "PSU: " + GameManager.instance.psuWatts + " W | " + GameManager.instance.psuTier;
-
-        if (GameManager.instance.psuTier == PSUGrade.Gold)
-        {
-            label.color = goldColor;
-        }
-        else if (GameManager.instance.psuTier == PSUGrade.Silver)
-        {
-            label.color = silverColor;
-        }
-        else
-        {
-            label.color = bronzeColor;
-        }
+        return nom;
     }
 }
