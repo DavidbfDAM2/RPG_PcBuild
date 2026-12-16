@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 10f9fac9418cf774fbdc60e78c52628b
+guid: 452f68954df40d341827fdc8d5c2b323
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4202569093866475378
-    second: RAM_SATA_0
+      213: -4568448792256211022
+    second: SATA_0
+  - first:
+      213: -3273880199521648044
+    second: SATA_1
+  - first:
+      213: 299816413187414100
+    second: SATA_2
+  - first:
+      213: -5315070653649054497
+    second: SATA_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -126,13 +135,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: RAM_SATA_0
+      name: SATA_0
       rect:
         serializedVersion: 2
-        x: 112
-        y: 46
-        width: 136
-        height: 406
+        x: 0
+        y: 2013
+        width: 12
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +150,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 27f42ff1356825a30800000000000000
-      internalID: 4202569093866475378
+      spriteID: 2b79103370c9990c0800000000000000
+      internalID: -4568448792256211022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SATA_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1843
+        width: 62
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452c356ed47d092d0800000000000000
+      internalID: -3273880199521648044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SATA_2
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 1935
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4581ed57079292400800000000000000
+      internalID: 299816413187414100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SATA_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1931
+        width: 62
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd41525a6631d36b0800000000000000
+      internalID: -5315070653649054497
       vertices: []
       indices: 
       edges: []
@@ -161,7 +236,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      RAM_SATA_0: 4202569093866475378
+      SATA_0: -4568448792256211022
+      SATA_1: -3273880199521648044
+      SATA_2: 299816413187414100
+      SATA_3: -5315070653649054497
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

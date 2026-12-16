@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: faa8a80d5a03bbb4b85465f99743ee91
+guid: c16ad5ff384895a489dda83bf7357ff0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4015206626090246502
-    second: GPU_8Pin_0
+      213: 3503120696573174751
+    second: Motherboard_0
+  - first:
+      213: 829519224471652851
+    second: Motherboard_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +129,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: GPU_8Pin_0
+      name: Motherboard_0
       rect:
         serializedVersion: 2
-        x: 86
-        y: 56
-        width: 156
-        height: 414
+        x: 11
+        y: 595
+        width: 1894
+        height: 537
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +144,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 66167e72721e8b730800000000000000
-      internalID: 4015206626090246502
+      spriteID: fd3209496b59d9030800000000000000
+      internalID: 3503120696573174751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Motherboard_1
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 0
+        width: 87
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f98df4f65b038b00800000000000000
+      internalID: 829519224471652851
       vertices: []
       indices: 
       edges: []
@@ -161,7 +186,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      GPU_8Pin_0: 4015206626090246502
+      Motherboard_0: 3503120696573174751
+      Motherboard_1: 829519224471652851
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
