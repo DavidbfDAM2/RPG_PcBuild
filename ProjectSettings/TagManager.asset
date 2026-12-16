@@ -50,5 +50,8 @@ TagManager:
   - name: Player
     uniqueID: 455733997
     locked: 0
+  - name: Bombolla
+    uniqueID: 3928560513
+    locked: 0
   m_RenderingLayers:
   - Default

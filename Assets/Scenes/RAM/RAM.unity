@@ -619,8 +619,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 115, y: -5}
-  m_SizeDelta: {x: -330, y: -90}
+  m_AnchoredPosition: {x: 115, y: -60}
+  m_SizeDelta: {x: -330, y: -120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &337196884
 MonoBehaviour:
@@ -1395,12 +1395,12 @@ PrefabInstance:
     - target: {fileID: 4140109400658373084, guid: 25cce7c797de4a1408d8a27ddf6a4d2b,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.246825
+      value: 10.65
       objectReference: {fileID: 0}
     - target: {fileID: 4140109400658373084, guid: 25cce7c797de4a1408d8a27ddf6a4d2b,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.164042
+      value: -5.89
       objectReference: {fileID: 0}
     - target: {fileID: 4140109400658373084, guid: 25cce7c797de4a1408d8a27ddf6a4d2b,
         type: 3}
@@ -1908,8 +1908,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -366406783
+  m_SortingLayer: 3
   m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1678756750311776067, guid: 5c6add754aee9b24bb6ad50b96fa7963,
@@ -21504,8 +21504,25 @@ MonoBehaviour:
   - {fileID: -1613689299, guid: 9d53f82c5868150469172bad8db71158, type: 3}
   - {fileID: 853311959, guid: 9d53f82c5868150469172bad8db71158, type: 3}
   - {fileID: 1823536856, guid: 9d53f82c5868150469172bad8db71158, type: 3}
-  frases: []
+  spriteContent: {fileID: 0}
+  frases:
+  - "Hola! Soc en Bit, el guardi\xE0 d'aquest m\xF2dul de mem\xF2ria RAM."
+  - "La RAM \xE9s on l'ordinador guarda les dades que est\xE0 fent servir ara mateix.
+    \xC9s molt r\xE0pida!"
+  - "Per\xF2 t\xE9 un problema: quan s'apaga l'ordinador, tot el que hi ha a la RAM
+    s'esborra."
+  - "Ajuda'm a portar els arxius de xip en xip. El xip on has de deixar cada arxiu
+    far\xE0 pampallugues."
+  - "Si ho aconsegueixes, et donar\xE9 la pe\xE7a de RAM. Som-hi!"
+  frasesFinals:
+  - "Ho has aconseguit! Tots els arxius s\xF3n al seu lloc."
+  - 'Ara ja saps com funciona la RAM: guarda les dades mentre l''ordinador les fa
+    servir.'
+  - "T\xE9, aqu\xED tens la pe\xE7a de RAM. Ja pots tornar per la sortida!"
   velocitatLletra: 0.03
+  quanAcabaDialegFinal:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &2060320581 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4396979168463184248, guid: beba2de28c9137544889a6b70176e560,
