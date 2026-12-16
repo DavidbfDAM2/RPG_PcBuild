@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Events;
 using TMPro;
 
 public class NPCDialeg : MonoBehaviour
@@ -13,16 +14,24 @@ public class NPCDialeg : MonoBehaviour
     [Header("Retrat que parla")]
     public Image retrat;              // la Image "Retrat" del panell
     public Sprite[] spritesParla;     // els 4 fotogrames de bit_targeta_parla
+    public Sprite spriteContent;      // bit_targeta_content (cara contenta del final)
 
     [Header("Frases d'en Bit")]
-    [TextArea(2, 5)]                  // fa la caixa de text més gran a l'Inspector
-    public string[] frases;
-    public float velocitatLletra = 0.03f;   // segons entre lletra i lletra
+    [TextArea(2, 5)]
+    public string[] frases;           // el que diu al principi
+    [TextArea(2, 5)]
+    public string[] frasesFinals;     // el que diu quan has acabat el minijoc
+    public float velocitatLletra = 0.03f;
+
+    [Header("Quan acaba el diàleg final")]
+    public UnityEvent quanAcabaDialegFinal;   // aquí s'hi pot connectar obrir la porta, etc.
 
     private bool jugadorAProp = false;
     private bool parlant = false;
     private bool escrivint = false;
+    private bool minijocAcabat = false;
     private int fraseActual = 0;
+    private string[] frasesActuals;   // les frases que està dient ara (inicials o finals)
     private Coroutine corrutinaEscriure;
 
     // Quan entres a l'escena surt la bombolla i el diàleg està amagat
@@ -46,16 +55,25 @@ public class NPCDialeg : MonoBehaviour
         }
     }
 
-    // Obro el quadre i començo a escriure la primera frase
+    // L'han de cridar els companys des del GameManager quan s'entreguen tots els arxius
+    [ContextMenu("Provar final")]     // per provar-ho: clic dret al component mentre fas Play
+    public void MinijocAcabat()
+    {
+        minijocAcabat = true;
+        bombolla.SetActive(true);     // torna a sortir la "!" perquè hi vagis a parlar
+    }
+
+    // Obro el quadre i trio quines frases toca dir
     void ComencarDialeg()
     {
-        if (frases.Length == 0) return;
+        frasesActuals = minijocAcabat ? frasesFinals : frases;
+        if (frasesActuals.Length == 0) return;
 
         parlant = true;
         fraseActual = 0;
         bombolla.SetActive(false);
         panellDialeg.SetActive(true);
-        MostrarFrase(frases[fraseActual]);
+        MostrarFrase(frasesActuals[fraseActual]);
     }
 
     // Passo a la frase següent o tanco si ja no n'hi ha més
@@ -63,8 +81,8 @@ public class NPCDialeg : MonoBehaviour
     {
         fraseActual++;
 
-        if (fraseActual < frases.Length)
-            MostrarFrase(frases[fraseActual]);
+        if (fraseActual < frasesActuals.Length)
+            MostrarFrase(frasesActuals[fraseActual]);
         else
             AcabarDialeg();
     }
@@ -81,13 +99,13 @@ public class NPCDialeg : MonoBehaviour
     {
         escrivint = true;
         textDialeg.text = frase;
-        textDialeg.maxVisibleCharacters = 0;      // amago totes les lletres
-        textDialeg.ForceMeshUpdate();             // perquè TMP compti bé les lletres
+        textDialeg.maxVisibleCharacters = 0;
+        textDialeg.ForceMeshUpdate();
         int total = textDialeg.textInfo.characterCount;
 
         for (int i = 1; i <= total; i++)
         {
-            textDialeg.maxVisibleCharacters = i;  // ensenyo una lletra més
+            textDialeg.maxVisibleCharacters = i;
 
             // cada 3 lletres canvio el fotograma de la boca
             if (retrat != null && spritesParla.Length > 0 && i % 3 == 0)
@@ -99,23 +117,31 @@ public class NPCDialeg : MonoBehaviour
         AcabarDEscriure();
     }
 
-    // Ensenyo la frase sencera i deixo la boca tancada
+    // Ensenyo la frase sencera i poso la cara de repòs
     void AcabarDEscriure()
     {
         if (corrutinaEscriure != null) StopCoroutine(corrutinaEscriure);
         escrivint = false;
         textDialeg.maxVisibleCharacters = 99999;
 
-        if (retrat != null && spritesParla.Length > 0)
-            retrat.sprite = spritesParla[0];      // el primer fotograma té la boca tancada
+        if (retrat == null) return;
+
+        // al final posa cara contenta; si no, boca tancada
+        if (minijocAcabat && spriteContent != null)
+            retrat.sprite = spriteContent;
+        else if (spritesParla.Length > 0)
+            retrat.sprite = spritesParla[0];
     }
 
-    // Tanco el quadre (la bombolla no torna a sortir fins que tornis a entrar a l'escena)
+    // Tanco el quadre; si era el diàleg final, aviso perquè passi el que toqui
     void AcabarDialeg()
     {
         AcabarDEscriure();
         parlant = false;
         panellDialeg.SetActive(false);
+
+        if (minijocAcabat && fraseActual >= frasesActuals.Length)
+            quanAcabaDialegFinal.Invoke();   // només si l'ha escoltat sencer
     }
 
     // El jugador entra a la zona d'en Bit
