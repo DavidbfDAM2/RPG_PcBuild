@@ -15,13 +15,12 @@ public class PlayerController : MonoBehaviour {
 
     bool activarpickups = false;
 
+
     // Use this for initialization
     void Start () {
 
-        if (SceneManager.GetActiveScene().name == "RAM")
-        {
-            activarpickups = true;
-        }
+       
+        
 
 
         //assignem el rigidbody
@@ -34,21 +33,11 @@ public class PlayerController : MonoBehaviour {
             playerAnimator = this.GetComponent<Animator>();
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (activarpickups)
-        {
-            if (other.CompareTag("RAM_Pickup"))
-            {
 
-                Destroy(other.gameObject);
-
-            }
-        }
-        
-    }
+   
     // Update is called once per frame
     void Update () {
+
         //podem la velocitat del rigidbody a on indica l'input
         playerRB.linearVelocity = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxis("Vertical")) * moveSpeed;
 
