@@ -125,7 +125,6 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
                 }
             }
 
-            rectTransform.localScale = Vector3.one * 1.06f;
             grupCanvas.blocksRaycasts = false;
 
             if (body != null)
@@ -196,7 +195,6 @@ public class CableDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
                     RectTransformUtility.RectangleContainsScreenPoint(endoll.rect, posicioPantalla, camera))
                 {
                     trobat = endoll;
-                    break;
                 }
             }
         }
