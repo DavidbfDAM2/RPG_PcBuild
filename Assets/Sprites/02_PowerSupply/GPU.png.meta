@@ -1,0 +1,1729 @@
+fileFormatVersion: 2
+guid: 5154643c326da2c40bbcdb5bbdb4ab42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8518112114960729320
+    second: GPU_0
+  - first:
+      213: -325700244981723754
+    second: GPU_1
+  - first:
+      213: 5636009188095441537
+    second: GPU_2
+  - first:
+      213: 3929674640814967155
+    second: GPU_3
+  - first:
+      213: -5094775332626470316
+    second: GPU_4
+  - first:
+      213: -2314851200665810308
+    second: GPU_5
+  - first:
+      213: -9116149725685869500
+    second: GPU_6
+  - first:
+      213: -8744845372674433774
+    second: GPU_7
+  - first:
+      213: 8001464624945328013
+    second: GPU_8
+  - first:
+      213: -2007499039836697497
+    second: GPU_9
+  - first:
+      213: -6731479997672338529
+    second: GPU_10
+  - first:
+      213: -4488356041548362969
+    second: GPU_11
+  - first:
+      213: -465838913967161070
+    second: GPU_12
+  - first:
+      213: 9138794505093320317
+    second: GPU_13
+  - first:
+      213: -5939437034228520104
+    second: GPU_14
+  - first:
+      213: 5887144674995592129
+    second: GPU_15
+  - first:
+      213: 4763498361912139166
+    second: GPU_16
+  - first:
+      213: -930809679306866295
+    second: GPU_17
+  - first:
+      213: 8948706840514831876
+    second: GPU_18
+  - first:
+      213: 1906528290134862980
+    second: GPU_19
+  - first:
+      213: 925323627126500069
+    second: GPU_20
+  - first:
+      213: 7113802370220330979
+    second: GPU_21
+  - first:
+      213: 5711150710323962198
+    second: GPU_22
+  - first:
+      213: 5027301776911007653
+    second: GPU_23
+  - first:
+      213: -406367608378840218
+    second: GPU_24
+  - first:
+      213: 2134501527823933161
+    second: GPU_25
+  - first:
+      213: 7767691306639080999
+    second: GPU_26
+  - first:
+      213: 7404360173919539234
+    second: GPU_27
+  - first:
+      213: -2735000952106169061
+    second: GPU_28
+  - first:
+      213: -622906139430699987
+    second: GPU_29
+  - first:
+      213: 1188874609686891550
+    second: GPU_30
+  - first:
+      213: -6577735446908146555
+    second: GPU_31
+  - first:
+      213: 7494062693033809702
+    second: GPU_32
+  - first:
+      213: -1656166430763872879
+    second: GPU_33
+  - first:
+      213: -8252132019224679467
+    second: GPU_34
+  - first:
+      213: -2311799157652500305
+    second: GPU_35
+  - first:
+      213: -6270942930119083340
+    second: GPU_36
+  - first:
+      213: -4942156196884474164
+    second: GPU_37
+  - first:
+      213: 4239276748582265872
+    second: GPU_38
+  - first:
+      213: 1687925988960034574
+    second: GPU_39
+  - first:
+      213: 1039942456774862447
+    second: GPU_40
+  - first:
+      213: -6858541670771063798
+    second: GPU_41
+  - first:
+      213: -7474316279030424053
+    second: GPU_42
+  - first:
+      213: 9033360814482375854
+    second: GPU_43
+  - first:
+      213: -6716644308477648731
+    second: GPU_44
+  - first:
+      213: -3386602640606041690
+    second: GPU_45
+  - first:
+      213: -6081569744958303068
+    second: GPU_46
+  - first:
+      213: -3809087371568958486
+    second: GPU_47
+  - first:
+      213: 2091895759105278616
+    second: GPU_48
+  - first:
+      213: -8425278930888263368
+    second: GPU_49
+  - first:
+      213: 56762887400292148
+    second: GPU_50
+  - first:
+      213: -5301893069990117413
+    second: GPU_51
+  - first:
+      213: 6285584013868187286
+    second: GPU_52
+  - first:
+      213: 3968913766488529884
+    second: GPU_53
+  - first:
+      213: -7596955100510890523
+    second: GPU_54
+  - first:
+      213: 1175095705716256641
+    second: GPU_55
+  - first:
+      213: 4035117553455265239
+    second: GPU_56
+  - first:
+      213: -2943179881019822291
+    second: GPU_57
+  - first:
+      213: -2222742504429106502
+    second: GPU_58
+  - first:
+      213: -5835689853986825913
+    second: GPU_59
+  - first:
+      213: 8422472338984998952
+    second: GPU_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GPU_0
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2020
+        width: 88
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e48f2176d9663670800000000000000
+      internalID: 8518112114960729320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_1
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1985
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d4b925a51ea7bf0800000000000000
+      internalID: -325700244981723754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_2
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 2028
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a3447ee70273e40800000000000000
+      internalID: 5636009188095441537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_3
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2011
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37903a8f342098630800000000000000
+      internalID: 3929674640814967155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_4
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 2042
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a606804d8bb49b0800000000000000
+      internalID: -5094775332626470316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_5
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1955
+        width: 70
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a8d6cf81fffdfd0800000000000000
+      internalID: -2314851200665810308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_6
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 2035
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441839bf1eec7180800000000000000
+      internalID: -9116149725685869500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_7
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 2017
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d950a377114a680800000000000000
+      internalID: -8744845372674433774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_8
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 2016
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f68bccea9ea0f60800000000000000
+      internalID: 8001464624945328013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_9
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 2012
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c889b624ee324e0800000000000000
+      internalID: -2007499039836697497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_10
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 2024
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bc7166b9af492a0800000000000000
+      internalID: -6731479997672338529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_11
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 2014
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b0806e5f726b1c0800000000000000
+      internalID: -4488356041548362969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_12
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1989
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2110f62d9f10989f0800000000000000
+      internalID: -465838913967161070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_13
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 2002
+        width: 152
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e0167de2583de70800000000000000
+      internalID: 9138794505093320317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_14
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 2008
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b62016c71e29da0800000000000000
+      internalID: -5939437034228520104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_15
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2004
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbd176f3e653b150800000000000000
+      internalID: 5887144674995592129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_16
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 2011
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d9de5a5885b1240800000000000000
+      internalID: 4763498361912139166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_17
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 2010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9814b6f37891513f0800000000000000
+      internalID: -930809679306866295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_18
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 2005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406aefb8571303c70800000000000000
+      internalID: 8948706840514831876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_19
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1990
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ca8bfe069557a10800000000000000
+      internalID: 1906528290134862980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_20
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1984
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eaa621bfe867dc00800000000000000
+      internalID: 925323627126500069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_21
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 1997
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef805fa09d49b260800000000000000
+      internalID: 7113802370220330979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_22
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1995
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6516493ef45124f40800000000000000
+      internalID: 5711150710323962198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_23
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1951
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af787f845094c540800000000000000
+      internalID: 5027301776911007653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_24
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1968
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66baa5e20da4c5af0800000000000000
+      internalID: -406367608378840218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_25
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 1963
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee597a94d54f9d10800000000000000
+      internalID: 2134501527823933161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_26
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 1968
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ebc11a6126ccb60800000000000000
+      internalID: 7767691306639080999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 949
+        width: 32
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2201683295291c660800000000000000
+      internalID: 7404360173919539234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_28
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 0
+        width: 1426
+        height: 1507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d4b5def135b0ad0800000000000000
+      internalID: -2735000952106169061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_29
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 1096
+        width: 60
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cb2de9a2efa57f0800000000000000
+      internalID: -622906139430699987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_30
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 777
+        width: 230
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c4ed8982bbf7010800000000000000
+      internalID: 1188874609686891550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 30
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c6b8c167037b4a0800000000000000
+      internalID: -6577735446908146555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_32
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 67
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62799c66052400860800000000000000
+      internalID: 7494062693033809702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_33
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d846de76d1409e0800000000000000
+      internalID: -1656166430763872879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_34
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 0
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db6c7276a98a7d80800000000000000
+      internalID: -8252132019224679467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_35
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 117
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa053102ae6daefd0800000000000000
+      internalID: -2311799157652500305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_36
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 118
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba318341a229f8a0800000000000000
+      internalID: -6270942930119083340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_37
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc69434af1fe96bb0800000000000000
+      internalID: -4942156196884474164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_38
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014a1dffdbfe4da30800000000000000
+      internalID: 4239276748582265872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_39
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fdc137eb7bc6710800000000000000
+      internalID: 1687925988960034574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_40
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 63
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66a9e2972e9e6e00800000000000000
+      internalID: 1039942456774862447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_41
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 161
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a040a7440b091d0a0800000000000000
+      internalID: -6858541670771063798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_42
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ed871e1f4e54890800000000000000
+      internalID: -7474316279030424053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_43
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 139
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4c72bccc1fc5d70800000000000000
+      internalID: 9033360814482375854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_44
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a06a86769fa9c2a0800000000000000
+      internalID: -6716644308477648731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_45
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 74
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9e64367de5001d0800000000000000
+      internalID: -3386602640606041690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_46
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a45ffad98ce99ba0800000000000000
+      internalID: -6081569744958303068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_47
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 65
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3b43b8737632bc0800000000000000
+      internalID: -3809087371568958486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_48
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 17
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892cd9c0c18e70d10800000000000000
+      internalID: 2091895759105278616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_49
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 158
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83972de8375631b80800000000000000
+      internalID: -8425278930888263368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_50
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f7beb9b89a9c000800000000000000
+      internalID: 56762887400292148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_51
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 146
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf322ee754eb66b0800000000000000
+      internalID: -5301893069990117413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_52
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 135
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ebc70bb51ea3750800000000000000
+      internalID: 6285584013868187286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_53
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbd4bbda0a641730800000000000000
+      internalID: 3968913766488529884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_54
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5d4732691329690800000000000000
+      internalID: -7596955100510890523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_55
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 11
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fed448157ce4010800000000000000
+      internalID: 1175095705716256641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_56
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 12
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5f4a0390e9ff730800000000000000
+      internalID: 4035117553455265239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_57
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 228
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2facb9ed79b727d0800000000000000
+      internalID: -2943179881019822291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_58
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 192
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba4754087b3721e0800000000000000
+      internalID: -2222742504429106502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_59
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 0
+        width: 266
+        height: 775
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74993c12ff6730fa0800000000000000
+      internalID: -5835689853986825913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPU_60
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82811c7d7f1a2e470800000000000000
+      internalID: 8422472338984998952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GPU_0: 8518112114960729320
+      GPU_1: -325700244981723754
+      GPU_10: -6731479997672338529
+      GPU_11: -4488356041548362969
+      GPU_12: -465838913967161070
+      GPU_13: 9138794505093320317
+      GPU_14: -5939437034228520104
+      GPU_15: 5887144674995592129
+      GPU_16: 4763498361912139166
+      GPU_17: -930809679306866295
+      GPU_18: 8948706840514831876
+      GPU_19: 1906528290134862980
+      GPU_2: 5636009188095441537
+      GPU_20: 925323627126500069
+      GPU_21: 7113802370220330979
+      GPU_22: 5711150710323962198
+      GPU_23: 5027301776911007653
+      GPU_24: -406367608378840218
+      GPU_25: 2134501527823933161
+      GPU_26: 7767691306639080999
+      GPU_27: 7404360173919539234
+      GPU_28: -2735000952106169061
+      GPU_29: -622906139430699987
+      GPU_3: 3929674640814967155
+      GPU_30: 1188874609686891550
+      GPU_31: -6577735446908146555
+      GPU_32: 7494062693033809702
+      GPU_33: -1656166430763872879
+      GPU_34: -8252132019224679467
+      GPU_35: -2311799157652500305
+      GPU_36: -6270942930119083340
+      GPU_37: -4942156196884474164
+      GPU_38: 4239276748582265872
+      GPU_39: 1687925988960034574
+      GPU_4: -5094775332626470316
+      GPU_40: 1039942456774862447
+      GPU_41: -6858541670771063798
+      GPU_42: -7474316279030424053
+      GPU_43: 9033360814482375854
+      GPU_44: -6716644308477648731
+      GPU_45: -3386602640606041690
+      GPU_46: -6081569744958303068
+      GPU_47: -3809087371568958486
+      GPU_48: 2091895759105278616
+      GPU_49: -8425278930888263368
+      GPU_5: -2314851200665810308
+      GPU_50: 56762887400292148
+      GPU_51: -5301893069990117413
+      GPU_52: 6285584013868187286
+      GPU_53: 3968913766488529884
+      GPU_54: -7596955100510890523
+      GPU_55: 1175095705716256641
+      GPU_56: 4035117553455265239
+      GPU_57: -2943179881019822291
+      GPU_58: -2222742504429106502
+      GPU_59: -5835689853986825913
+      GPU_6: -9116149725685869500
+      GPU_60: 8422472338984998952
+      GPU_7: -8744845372674433774
+      GPU_8: 8001464624945328013
+      GPU_9: -2007499039836697497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
