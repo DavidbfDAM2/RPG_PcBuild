@@ -231,7 +231,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -309,12 +309,12 @@ TextureImporter:
       name: GPU_0
       rect:
         serializedVersion: 2
-        x: 1535
-        y: 2020
-        width: 88
-        height: 28
+        x: 1536
+        y: 2021
+        width: 86
+        height: 27
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,12 +331,12 @@ TextureImporter:
       name: GPU_1
       rect:
         serializedVersion: 2
-        x: 1586
-        y: 1985
-        width: 58
-        height: 61
+        x: 1587
+        y: 1986
+        width: 56
+        height: 59
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,12 +353,12 @@ TextureImporter:
       name: GPU_2
       rect:
         serializedVersion: 2
-        x: 1644
-        y: 2028
-        width: 14
-        height: 16
+        x: 1645
+        y: 2029
+        width: 12
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -375,12 +375,12 @@ TextureImporter:
       name: GPU_3
       rect:
         serializedVersion: 2
-        x: 1648
-        y: 2011
-        width: 8
-        height: 13
+        x: 1649
+        y: 2012
+        width: 6
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -397,12 +397,12 @@ TextureImporter:
       name: GPU_4
       rect:
         serializedVersion: 2
-        x: 1650
-        y: 2042
-        width: 8
-        height: 6
+        x: 1651
+        y: 2043
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -419,12 +419,12 @@ TextureImporter:
       name: GPU_5
       rect:
         serializedVersion: 2
-        x: 1656
-        y: 1955
-        width: 70
-        height: 93
+        x: 1657
+        y: 1956
+        width: 68
+        height: 92
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -441,12 +441,12 @@ TextureImporter:
       name: GPU_6
       rect:
         serializedVersion: 2
-        x: 1657
-        y: 2035
-        width: 8
-        height: 13
+        x: 1658
+        y: 2036
+        width: 6
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -463,12 +463,12 @@ TextureImporter:
       name: GPU_7
       rect:
         serializedVersion: 2
-        x: 1658
-        y: 2017
-        width: 10
-        height: 18
+        x: 1659
+        y: 2018
+        width: 8
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -485,12 +485,12 @@ TextureImporter:
       name: GPU_8
       rect:
         serializedVersion: 2
-        x: 1684
-        y: 2016
-        width: 10
-        height: 10
+        x: 1685
+        y: 2017
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -507,12 +507,12 @@ TextureImporter:
       name: GPU_9
       rect:
         serializedVersion: 2
-        x: 1706
-        y: 2012
-        width: 7
-        height: 8
+        x: 1721
+        y: 2025
+        width: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -529,12 +529,12 @@ TextureImporter:
       name: GPU_10
       rect:
         serializedVersion: 2
-        x: 1720
-        y: 2024
-        width: 10
-        height: 8
+        x: 1727
+        y: 2015
+        width: 4
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -551,12 +551,12 @@ TextureImporter:
       name: GPU_11
       rect:
         serializedVersion: 2
-        x: 1726
-        y: 2014
-        width: 6
-        height: 9
+        x: 1729
+        y: 1990
+        width: 30
+        height: 58
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -573,12 +573,12 @@ TextureImporter:
       name: GPU_12
       rect:
         serializedVersion: 2
-        x: 1728
-        y: 1989
-        width: 32
-        height: 59
+        x: 1761
+        y: 2003
+        width: 150
+        height: 45
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -595,12 +595,12 @@ TextureImporter:
       name: GPU_13
       rect:
         serializedVersion: 2
-        x: 1760
-        y: 2002
-        width: 152
-        height: 46
+        x: 1675
+        y: 2009
+        width: 4
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -617,12 +617,12 @@ TextureImporter:
       name: GPU_14
       rect:
         serializedVersion: 2
-        x: 1674
-        y: 2008
+        x: 1681
+        y: 2005
         width: 6
-        height: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -639,12 +639,12 @@ TextureImporter:
       name: GPU_15
       rect:
         serializedVersion: 2
-        x: 1680
-        y: 2004
+        x: 1693
+        y: 2012
         width: 8
-        height: 13
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -661,12 +661,12 @@ TextureImporter:
       name: GPU_16
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 2011
-        width: 10
-        height: 7
+        x: 1707
+        y: 2013
+        width: 5
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -683,12 +683,12 @@ TextureImporter:
       name: GPU_17
       rect:
         serializedVersion: 2
-        x: 1730
-        y: 2010
-        width: 6
-        height: 6
+        x: 1731
+        y: 2011
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -705,12 +705,12 @@ TextureImporter:
       name: GPU_18
       rect:
         serializedVersion: 2
-        x: 1730
-        y: 2005
-        width: 6
-        height: 6
+        x: 1731
+        y: 2006
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -727,12 +727,12 @@ TextureImporter:
       name: GPU_19
       rect:
         serializedVersion: 2
-        x: 1666
-        y: 1990
-        width: 6
-        height: 8
+        x: 1679
+        y: 1985
+        width: 17
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -749,12 +749,12 @@ TextureImporter:
       name: GPU_20
       rect:
         serializedVersion: 2
-        x: 1678
-        y: 1984
-        width: 19
-        height: 15
+        x: 1687
+        y: 1998
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -771,12 +771,12 @@ TextureImporter:
       name: GPU_21
       rect:
         serializedVersion: 2
-        x: 1686
-        y: 1997
-        width: 6
-        height: 7
+        x: 1745
+        y: 1996
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -793,12 +793,12 @@ TextureImporter:
       name: GPU_22
       rect:
         serializedVersion: 2
-        x: 1744
-        y: 1995
-        width: 6
+        x: 1667
+        y: 1991
+        width: 4
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -815,12 +815,12 @@ TextureImporter:
       name: GPU_23
       rect:
         serializedVersion: 2
-        x: 1592
-        y: 1951
-        width: 60
-        height: 35
+        x: 1593
+        y: 1952
+        width: 58
+        height: 33
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -837,12 +837,12 @@ TextureImporter:
       name: GPU_24
       rect:
         serializedVersion: 2
-        x: 1688
-        y: 1968
-        width: 8
-        height: 10
+        x: 1689
+        y: 1969
+        width: 6
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -859,12 +859,12 @@ TextureImporter:
       name: GPU_25
       rect:
         serializedVersion: 2
-        x: 1690
-        y: 1963
-        width: 6
-        height: 6
+        x: 1691
+        y: 1964
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -881,12 +881,12 @@ TextureImporter:
       name: GPU_26
       rect:
         serializedVersion: 2
-        x: 1698
-        y: 1968
-        width: 8
-        height: 7
+        x: 1699
+        y: 1969
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -900,37 +900,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GPU_27
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 949
-        width: 32
-        height: 496
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2201683295291c660800000000000000
-      internalID: 7404360173919539234
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: GPU_28
       rect:
         serializedVersion: 2
-        x: 318
-        y: 0
-        width: 1426
-        height: 1507
+        x: 319
+        y: 510
+        width: 1424
+        height: 996
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -944,81 +922,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GPU_29
-      rect:
-        serializedVersion: 2
-        x: 1794
-        y: 1096
-        width: 60
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d2cb2de9a2efa57f0800000000000000
-      internalID: -622906139430699987
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GPU_30
-      rect:
-        serializedVersion: 2
-        x: 1818
-        y: 777
-        width: 230
-        height: 284
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e1c4ed8982bbf7010800000000000000
-      internalID: 1188874609686891550
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GPU_31
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 255
-        width: 30
-        height: 272
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 58c6b8c167037b4a0800000000000000
-      internalID: -6577735446908146555
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: GPU_32
       rect:
         serializedVersion: 2
-        x: 886
-        y: 67
-        width: 10
-        height: 6
+        x: 887
+        y: 68
+        width: 8
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1035,12 +947,12 @@ TextureImporter:
       name: GPU_33
       rect:
         serializedVersion: 2
-        x: 890
-        y: 77
-        width: 6
-        height: 6
+        x: 891
+        y: 78
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1057,12 +969,12 @@ TextureImporter:
       name: GPU_34
       rect:
         serializedVersion: 2
-        x: 949
+        x: 950
         y: 0
-        width: 8
-        height: 5
+        width: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1079,12 +991,12 @@ TextureImporter:
       name: GPU_35
       rect:
         serializedVersion: 2
-        x: 976
-        y: 117
-        width: 6
-        height: 6
+        x: 977
+        y: 118
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1101,12 +1013,12 @@ TextureImporter:
       name: GPU_36
       rect:
         serializedVersion: 2
-        x: 996
-        y: 118
-        width: 6
-        height: 6
+        x: 997
+        y: 119
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1123,12 +1035,12 @@ TextureImporter:
       name: GPU_37
       rect:
         serializedVersion: 2
-        x: 1006
-        y: 112
-        width: 6
-        height: 7
+        x: 1007
+        y: 113
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1145,12 +1057,12 @@ TextureImporter:
       name: GPU_38
       rect:
         serializedVersion: 2
-        x: 1011
+        x: 1012
         y: 0
-        width: 10
-        height: 6
+        width: 8
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1167,12 +1079,12 @@ TextureImporter:
       name: GPU_39
       rect:
         serializedVersion: 2
-        x: 1016
-        y: 109
-        width: 6
-        height: 6
+        x: 1017
+        y: 110
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1189,12 +1101,12 @@ TextureImporter:
       name: GPU_40
       rect:
         serializedVersion: 2
-        x: 1072
-        y: 63
-        width: 6
-        height: 7
+        x: 1073
+        y: 64
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1211,12 +1123,12 @@ TextureImporter:
       name: GPU_41
       rect:
         serializedVersion: 2
-        x: 1146
-        y: 161
-        width: 6
-        height: 7
+        x: 1147
+        y: 162
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1233,12 +1145,12 @@ TextureImporter:
       name: GPU_42
       rect:
         serializedVersion: 2
-        x: 1162
-        y: 113
-        width: 6
-        height: 6
+        x: 1163
+        y: 114
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1255,12 +1167,12 @@ TextureImporter:
       name: GPU_43
       rect:
         serializedVersion: 2
-        x: 1178
-        y: 139
-        width: 6
-        height: 8
+        x: 1179
+        y: 140
+        width: 4
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1277,12 +1189,12 @@ TextureImporter:
       name: GPU_44
       rect:
         serializedVersion: 2
-        x: 1186
-        y: 7
-        width: 6
-        height: 6
+        x: 1187
+        y: 8
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1299,12 +1211,12 @@ TextureImporter:
       name: GPU_45
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 74
-        width: 8
-        height: 6
+        x: 1201
+        y: 75
+        width: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1321,12 +1233,12 @@ TextureImporter:
       name: GPU_46
       rect:
         serializedVersion: 2
-        x: 1210
-        y: 61
-        width: 6
-        height: 6
+        x: 1211
+        y: 62
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1343,12 +1255,12 @@ TextureImporter:
       name: GPU_47
       rect:
         serializedVersion: 2
-        x: 1242
-        y: 65
-        width: 6
-        height: 10
+        x: 1243
+        y: 66
+        width: 4
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1365,12 +1277,12 @@ TextureImporter:
       name: GPU_48
       rect:
         serializedVersion: 2
-        x: 1242
-        y: 17
-        width: 6
-        height: 8
+        x: 1243
+        y: 18
+        width: 4
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1387,12 +1299,12 @@ TextureImporter:
       name: GPU_49
       rect:
         serializedVersion: 2
-        x: 1250
-        y: 158
-        width: 8
-        height: 8
+        x: 1251
+        y: 159
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1409,12 +1321,12 @@ TextureImporter:
       name: GPU_50
       rect:
         serializedVersion: 2
-        x: 1268
-        y: 97
-        width: 10
-        height: 10
+        x: 1269
+        y: 98
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1431,12 +1343,12 @@ TextureImporter:
       name: GPU_51
       rect:
         serializedVersion: 2
-        x: 1302
-        y: 146
-        width: 8
-        height: 9
+        x: 1303
+        y: 147
+        width: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1453,12 +1365,12 @@ TextureImporter:
       name: GPU_52
       rect:
         serializedVersion: 2
-        x: 1302
-        y: 135
-        width: 6
-        height: 8
+        x: 1303
+        y: 136
+        width: 4
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1475,12 +1387,12 @@ TextureImporter:
       name: GPU_53
       rect:
         serializedVersion: 2
-        x: 1304
-        y: 121
-        width: 6
-        height: 6
+        x: 1305
+        y: 122
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1497,12 +1409,12 @@ TextureImporter:
       name: GPU_54
       rect:
         serializedVersion: 2
-        x: 1304
+        x: 1305
         y: 0
-        width: 7
-        height: 5
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1519,12 +1431,12 @@ TextureImporter:
       name: GPU_55
       rect:
         serializedVersion: 2
-        x: 1322
-        y: 11
-        width: 8
-        height: 12
+        x: 1323
+        y: 12
+        width: 6
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1541,12 +1453,12 @@ TextureImporter:
       name: GPU_56
       rect:
         serializedVersion: 2
-        x: 1334
-        y: 12
-        width: 8
-        height: 6
+        x: 1335
+        y: 13
+        width: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1563,12 +1475,12 @@ TextureImporter:
       name: GPU_57
       rect:
         serializedVersion: 2
-        x: 1336
-        y: 228
-        width: 6
-        height: 7
+        x: 1337
+        y: 229
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1585,12 +1497,12 @@ TextureImporter:
       name: GPU_58
       rect:
         serializedVersion: 2
-        x: 1384
-        y: 192
-        width: 6
-        height: 7
+        x: 1385
+        y: 193
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1604,37 +1516,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GPU_59
-      rect:
-        serializedVersion: 2
-        x: 1782
-        y: 0
-        width: 266
-        height: 775
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74993c12ff6730fa0800000000000000
-      internalID: -5835689853986825913
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: GPU_60
       rect:
         serializedVersion: 2
-        x: 1982
+        x: 1983
         y: 0
-        width: 7
-        height: 5
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1651,7 +1541,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 270a365cdd1454d42ba50051b573eee1
     internalID: 0
     vertices: []
     indices: 
@@ -1659,7 +1549,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       GPU_0: 8518112114960729320
       GPU_1: -325700244981723754
@@ -1719,6 +1611,7 @@ TextureImporter:
       GPU_59: -5835689853986825913
       GPU_6: -9116149725685869500
       GPU_60: 8422472338984998952
+      GPU_61: 903974377
       GPU_7: -8744845372674433774
       GPU_8: 8001464624945328013
       GPU_9: -2007499039836697497

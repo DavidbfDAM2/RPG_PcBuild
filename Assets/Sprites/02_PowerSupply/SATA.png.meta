@@ -135,59 +135,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SATA_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 2013
-        width: 12
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2b79103370c9990c0800000000000000
-      internalID: -4568448792256211022
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SATA_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1843
-        width: 62
-        height: 182
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 452c356ed47d092d0800000000000000
-      internalID: -3273880199521648044
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: SATA_2
       rect:
         serializedVersion: 2
-        x: 26
-        y: 0
-        width: 1935
-        height: 2048
+        x: 330
+        y: 770
+        width: 1411
+        height: 510
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -200,33 +156,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: SATA_3
-      rect:
-        serializedVersion: 2
-        x: 55
-        y: 1931
-        width: 62
-        height: 117
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fd41525a6631d36b0800000000000000
-      internalID: -5315070653649054497
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1eb75d54a72364c4d8273d225f751a65
     internalID: 0
     vertices: []
     indices: 

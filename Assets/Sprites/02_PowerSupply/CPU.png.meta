@@ -129,12 +129,12 @@ TextureImporter:
       name: CPU_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 56
-        width: 1845
-        height: 1991
+        x: 285
+        y: 505
+        width: 1471
+        height: 1033
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e5fcc080d13553043892ae8b90a267f7
     internalID: 0
     vertices: []
     indices: 
