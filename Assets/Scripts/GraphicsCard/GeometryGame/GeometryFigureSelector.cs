@@ -29,8 +29,9 @@ public class GeometryFigureSelector : MonoBehaviour
             {
                 indexFigures = (int)activeRoom.completedFigure.Value;
             }
+            // Aquesta condició és per si falla tingui per defecte la casa
             else
-            { indexFigures = 0; }
+            { indexFigures = 2; }
         }
 
         // Activem el puzzle

@@ -162,6 +162,10 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
         {
             CloseTexturesGame();
         }
+        else if (currentStage == RoomStage.playLightingShadows)
+        {
+
+        }
     }
 
     // Inicia el retorn a la sala GPU
@@ -194,7 +198,9 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
                     if(selectedFigure != null)
                     {
+                        // Desa la figura pels següents minijocs
                         completedFigure = selectedFigure.SelectedFigure;
+                        // Mostra quina figura ha quedat guardada pels següents minijocs
                         Debug.Log(completedFigure);
                     }
                 }
@@ -278,7 +284,7 @@ public class RoomController : MonoBehaviour// controla el recorregut de l'escena
 
             // Inicia la descàrrega de l'escena
             AsyncOperation operation = SceneManager.UnloadSceneAsync(texturesGame);
-            // quan acaba la descàrrega avança a la següent taula, si no, reactiva l'última
+            // quan acaba la descàrrega avança a ombres i iluminació si s'ha completat, si no, reactiva textures
             operation.completed += OnTexturesColorsUnloaded;
         }
     }
