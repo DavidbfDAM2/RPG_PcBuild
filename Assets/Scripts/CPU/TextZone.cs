@@ -9,17 +9,19 @@ public class TextZone : MonoBehaviour
     [TextArea(2, 5)]
     [SerializeField] private string message;
     [SerializeField] private float typeSpeed = 0.03f;
-    [SerializeField] private bool showOnce = true;
 
-    private bool shown;
+    private static TextZone current;
     private Coroutine typing;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
-        if (showOnce && shown) return;
+        if (panel == null || textUI == null)
+        {
+            return;
+        }
 
-        shown = true;
+        current = this;
         panel.SetActive(true);
 
         if (typing != null) StopCoroutine(typing);
@@ -29,9 +31,11 @@ public class TextZone : MonoBehaviour
     private void OnTriggerExit2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
+        if (current != this) return;      
 
         if (typing != null) StopCoroutine(typing);
         panel.SetActive(false);
+        current = null;
     }
 
     private IEnumerator TypeText()
@@ -40,7 +44,7 @@ public class TextZone : MonoBehaviour
         foreach (char c in message)
         {
             textUI.text += c;
-            yield return new WaitForSeconds(typeSpeed);
+            yield return new WaitForSecondsRealtime(typeSpeed);
         }
     }
 }
