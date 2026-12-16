@@ -2142,15 +2142,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialeg
   bombolla: {fileID: 2082172820}
-  panellDialeg: {fileID: 0}
-  textDialeg: {fileID: 0}
-  retrat: {fileID: 0}
+  panellDialeg: {fileID: 1719696586}
+  textDialeg: {fileID: 337196884}
+  retrat: {fileID: 896329407}
   spritesParla:
   - {fileID: -39896715669200404, guid: 9d53f82c5868150469172bad8db71158, type: 3}
   - {fileID: -1613689299, guid: 9d53f82c5868150469172bad8db71158, type: 3}
   - {fileID: 853311959, guid: 9d53f82c5868150469172bad8db71158, type: 3}
   - {fileID: 1823536856, guid: 9d53f82c5868150469172bad8db71158, type: 3}
-  spriteContent: {fileID: 0}
+  spriteContent: {fileID: 5762473566730564711, guid: de58d2fb3fb12df40b1924f85a65469a,
+    type: 3}
   frases:
   - "Hola! Soc en Bit, el guardi\xE0 d'aquest m\xF2dul de mem\xF2ria RAM."
   - "La RAM \xE9s on l'ordinador guarda les dades que est\xE0 fent servir ara mateix.
